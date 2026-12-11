@@ -1,0 +1,348 @@
+name: LabMetrica Build, Deploy to GitHub Pages & Live Selenium E2E
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      base_url_override:
+        description: "Optional live deployment BASE_URL override (never localhost)"
+        required: false
+        default: ""
+      workers:
+        description: "Number of pytest-xdist parallel workers"
+        required: false
+        default: "4"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: read
+
+concurrency:
+  group: "labmetrica-pages-e2e-${{ github.ref }}"
+  cancel-in-progress: false
+
+env:
+  APP_DIR: "app/labmetrica-react"
+  AUTOMATION_DIR: "app/automation"
+  RESULTS_DIR: "app/automation/Test Results"
+
+jobs:
+  build-and-static-analysis:
+    name: Build & Static Analysis
+    runs-on: ubuntu-latest
+    outputs:
+      commit_sha: ${{ steps.meta.outputs.commit_sha }}
+      branch_name: ${{ steps.meta.outputs.branch_name }}
+      run_id: ${{ steps.meta.outputs.run_id }}
+      exec_timestamp: ${{ steps.meta.outputs.exec_timestamp }}
+      build_status: ${{ steps.build.outputs.build_status }}
+      static_status: ${{ steps.static.outputs.static_status }}
+      app_dir: ${{ steps.meta.outputs.app_dir }}
+      automation_dir: ${{ steps.meta.outputs.automation_dir }}
+
+    steps:
+      # Stage 1 — Repository Checkout & Metadata
+      - name: Stage 1 — Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Record pipeline metadata
+        id: meta
+        run: |
+          if [ -d "app/labmetrica-react" ]; then
+            APP_PATH="app/labmetrica-react"
+            AUTO_PATH="app/automation"
+          else
+            APP_PATH="labmetrica-react"
+            AUTO_PATH="automation"
+          fi
+          echo "app_dir=${APP_PATH}" >> "$GITHUB_OUTPUT"
+          echo "automation_dir=${AUTO_PATH}" >> "$GITHUB_OUTPUT"
+          echo "commit_sha=${GITHUB_SHA}" >> "$GITHUB_OUTPUT"
+          echo "branch_name=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
+          echo "run_id=${GITHUB_RUN_ID}" >> "$GITHUB_OUTPUT"
+          echo "exec_timestamp=$(date -u +"%Y-%m-%dT%H:%M:%SZ")" >> "$GITHUB_OUTPUT"
+          echo "Commit: ${GITHUB_SHA} | Branch: ${GITHUB_REF_NAME} | Run: ${GITHUB_RUN_ID}"
+
+      # Stage 2 — Dependency Installation
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: "**/labmetrica-react/package-lock.json"
+
+      - name: Stage 2 — Install frontend dependencies
+        id: install
+        working-directory: ${{ steps.meta.outputs.app_dir }}
+        run: |
+          if npm ci; then
+            echo "install_status=PASSED" >> "$GITHUB_OUTPUT"
+          else
+            echo "install_status=FAILED" >> "$GITHUB_OUTPUT"
+            exit 1
+          fi
+
+      # Stage 3 — Build Application
+      - name: Stage 3 — Build production React bundle
+        id: build
+        working-directory: ${{ steps.meta.outputs.app_dir }}
+        env:
+          VITE_BASE_PATH: "/${{ github.event.repository.name }}/"
+          VITE_API_BASE_URL: ${{ vars.API_BASE_URL || '' }}
+        run: |
+          set -e
+          npm run build
+          test -f dist/index.html
+          test -f dist/404.html
+          JS_COUNT=$(find dist/assets -name "*.js" | wc -l)
+          CSS_COUNT=$(find dist/assets -name "*.css" | wc -l)
+          echo "Built JS assets: ${JS_COUNT}, CSS assets: ${CSS_COUNT}"
+          test "$JS_COUNT" -ge 1
+          test "$CSS_COUNT" -ge 1
+          if grep -rn "http://localhost" dist/; then
+            echo "ERROR: Hardcoded localhost reference detected in production build!"
+            echo "build_status=FAILED" >> "$GITHUB_OUTPUT"
+            exit 1
+          fi
+          echo "build_status=PASSED" >> "$GITHUB_OUTPUT"
+
+      # Stage 4 — Static Analysis & Unit Tests
+      - name: Stage 4 — Run ESLint, unit tests, and security audit
+        id: static
+        working-directory: ${{ steps.meta.outputs.app_dir }}
+        run: |
+          set -e
+          npm run lint
+          npm test
+          npm audit --omit=dev --audit-level=high || echo "Non-blocking dev/prod audit notice logged"
+          echo "static_status=PASSED" >> "$GITHUB_OUTPUT"
+
+      - name: Setup GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "${{ steps.meta.outputs.app_dir }}/dist"
+
+  deploy-pages:
+    name: Stage 5 — Deploy to GitHub Pages
+    needs: build-and-static-analysis
+    if: |
+      github.event_name != 'pull_request' &&
+      github.event.pull_request.head.repo.fork != true
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+      deploy_status: ${{ steps.deploy_status.outputs.status }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Record deploy status
+        id: deploy_status
+        if: always()
+        run: |
+          if [ "${{ steps.deployment.outcome }}" = "success" ]; then
+            echo "status=PASSED" >> "$GITHUB_OUTPUT"
+          else
+            echo "status=FAILED" >> "$GITHUB_OUTPUT"
+          fi
+
+  verify-and-e2e:
+    name: Stages 6-13 — Verify Live Deployment & Selenium E2E
+    needs: [build-and-static-analysis, deploy-pages]
+    if: |
+      always() &&
+      needs.build-and-static-analysis.result == 'success' &&
+      github.event_name != 'pull_request' &&
+      github.event.pull_request.head.repo.fork != true
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: read
+      id-token: write
+      actions: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "**/automation/requirements.txt"
+
+      - name: Setup Chrome for Headless Selenium
+        uses: browser-actions/setup-chrome@v1
+        with:
+          chrome-version: stable
+
+      - name: Install Python automation dependencies
+        working-directory: ${{ needs.build-and-static-analysis.outputs.automation_dir }}
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Resolve live deployment URL
+        id: target
+        run: |
+          RAW_URL="${{ inputs.base_url_override }}"
+          if [ -z "$RAW_URL" ]; then
+            RAW_URL="${{ vars.BASE_URL }}"
+          fi
+          if [ -z "$RAW_URL" ]; then
+            RAW_URL="${{ needs.deploy-pages.outputs.page_url }}"
+          fi
+          if [ -z "$RAW_URL" ]; then
+            echo "ERROR: No live BASE_URL could be resolved."
+            exit 1
+          fi
+          case "$RAW_URL" in
+            *localhost*|*127.0.0.1*)
+              echo "ERROR: Localhost URLs are prohibited in live CI Selenium tests: $RAW_URL"
+              exit 1
+              ;;
+          esac
+          echo "base_url=${RAW_URL}" >> "$GITHUB_OUTPUT"
+          echo "Resolved live BASE_URL: ${RAW_URL}"
+
+      # Stage 6 & 7 — Wait for Deployment & Verify Live Deployment
+      - name: Stages 6-7 — Wait for & verify live deployment
+        id: verify
+        working-directory: ${{ needs.build-and-static-analysis.outputs.automation_dir }}
+        env:
+          BASE_URL: ${{ steps.target.outputs.base_url }}
+          API_BASE_URL: ${{ vars.API_BASE_URL || '' }}
+          WAIT_RETRIES: "12"
+          WAIT_INTERVAL: "10"
+        run: |
+          python utils/deployment_verifier.py \
+            --base-url "$BASE_URL" \
+            --api-base-url "$API_BASE_URL" \
+            --retries "$WAIT_RETRIES" \
+            --interval "$WAIT_INTERVAL" \
+            --output "Test Results/JSON/deployment-diagnostics.json"
+
+      # Fetch historical results before report generation
+      - name: Stage 13a — Fetch historical execution results
+        if: always()
+        working-directory: ${{ needs.build-and-static-analysis.outputs.automation_dir }}
+        run: |
+          python utils/history_manager.py fetch \
+            --branch results-history \
+            --output "Test Results/JSON/history.json" || true
+
+      # Stage 8 — Selenium E2E Testing (runs ONLY if deployment verification succeeded)
+      - name: Stage 8 — Execute Selenium E2E suite against live deployment
+        id: selenium
+        if: steps.verify.outcome == 'success'
+        working-directory: ${{ needs.build-and-static-analysis.outputs.automation_dir }}
+        env:
+          BASE_URL: ${{ steps.target.outputs.base_url }}
+          API_BASE_URL: ${{ vars.API_BASE_URL || '' }}
+          HEADLESS: "true"
+          BROWSER: "chrome"
+          WORKERS: ${{ inputs.workers || vars.WORKERS || '4' }}
+          TEST_ENV: "ci"
+          GOOGLE_TEST_USER: ${{ secrets.GOOGLE_TEST_USER || '' }}
+          GOOGLE_TEST_PASSWORD: ${{ secrets.GOOGLE_TEST_PASSWORD || '' }}
+          EXECUTION_ID: "${{ github.run_id }}-${{ github.run_attempt }}"
+          COMMIT_SHA: "${{ needs.build-and-static-analysis.outputs.commit_sha }}"
+          BRANCH_NAME: "${{ needs.build-and-static-analysis.outputs.branch_name }}"
+        run: |
+          set +e
+          pytest -n "${WORKERS}" \
+            --html="Test Results/HTML/pytest-raw.html" \
+            --self-contained-html \
+            --junitxml="Test Results/JSON/junit.xml"
+          PYTEST_EXIT=$?
+          echo "pytest_exit=${PYTEST_EXIT}" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      # Stage 9 — Generate Reports (even if deployment or Selenium failed)
+      - name: Stage 9 — Generate JSON, HTML, and Markdown reports
+        id: reports
+        if: always()
+        working-directory: ${{ needs.build-and-static-analysis.outputs.automation_dir }}
+        env:
+          BASE_URL: ${{ steps.target.outputs.base_url }}
+          API_BASE_URL: ${{ vars.API_BASE_URL || '' }}
+          BUILD_STATUS: ${{ needs.build-and-static-analysis.outputs.build_status }}
+          STATIC_STATUS: ${{ needs.build-and-static-analysis.outputs.static_status }}
+          DEPLOY_STATUS: ${{ needs.deploy-pages.outputs.deploy_status }}
+          VERIFY_STATUS: ${{ steps.verify.outcome == 'success' && 'PASSED' || 'FAILED' }}
+          COMMIT_SHA: ${{ needs.build-and-static-analysis.outputs.commit_sha }}
+          BRANCH_NAME: ${{ needs.build-and-static-analysis.outputs.branch_name }}
+          EXECUTION_ID: "${{ github.run_id }}-${{ github.run_attempt }}"
+          EXEC_TIMESTAMP: ${{ needs.build-and-static-analysis.outputs.exec_timestamp }}
+        run: |
+          python utils/report_generator.py
+
+      # Stage 10 — Generate Excel Reports
+      - name: Stage 10 — Generate Excel workbooks
+        id: excel
+        if: always()
+        working-directory: ${{ needs.build-and-static-analysis.outputs.automation_dir }}
+        run: |
+          python utils/excel_generator.py
+
+      # Stage 13b — Persist Historical Execution Results safely across concurrent runs
+      - name: Stage 13b — Store historical execution results
+        if: always() && github.event.pull_request.head.repo.fork != true
+        working-directory: ${{ needs.build-and-static-analysis.outputs.automation_dir }}
+        run: |
+          python utils/history_manager.py record \
+            --branch results-history \
+            --results "Test Results/JSON/execution-results.json" \
+            --history "Test Results/JSON/history.json" || true
+
+      # Stage 11 — Upload Artifacts (always, 30 days retention)
+      - name: Stage 11 — Upload test reports and diagnostic artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: labmetrica-e2e-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 30
+          if-no-files-found: warn
+          path: |
+            ${{ needs.build-and-static-analysis.outputs.automation_dir }}/Test Results/
+            ${{ needs.build-and-static-analysis.outputs.automation_dir }}/screenshots/
+            ${{ needs.build-and-static-analysis.outputs.automation_dir }}/logs/
+
+      # Stage 12 — Publish GitHub Actions Step Summary
+      - name: Stage 12 — Publish GitHub Actions summary
+        if: always()
+        working-directory: ${{ needs.build-and-static-analysis.outputs.automation_dir }}
+        run: |
+          python utils/summary_generator.py \
+            --results "Test Results/JSON/execution-results.json" \
+            --diagnostics "Test Results/JSON/deployment-diagnostics.json" \
+            --summary-out "$GITHUB_STEP_SUMMARY"
+
+      # Final Quality Gate
+      - name: Enforce CI/CD Quality Gate
+        if: always()
+        working-directory: ${{ needs.build-and-static-analysis.outputs.automation_dir }}
+        run: |
+          python utils/quality_gate.py \
+            --results "Test Results/JSON/execution-results.json" \
+            --verify-outcome "${{ steps.verify.outcome }}"

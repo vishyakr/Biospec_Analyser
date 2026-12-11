@@ -1,0 +1,42 @@
+{
+  "navigation_pages": [
+    "Overview",
+    "Ingredients",
+    "Formulation Builder",
+    "Analysis",
+    "Datasets",
+    "Quick Profiler",
+    "Risk Heatmap",
+    "Reaction Predictor",
+    "Lab Workflow",
+    "Stock Manager",
+    "Solubility Calculator",
+    "Dilution Calculator",
+    "Buffer Calculator"
+  ],
+  "solubility_cases": [
+    { "ingredient": "Sodium Chloride", "conc": 1.0, "c_unit": "M (mol/L)", "vol": 100.0, "v_unit": "mL", "expected_status": "passed" },
+    { "ingredient": "Ethanol", "conc": 10.0, "c_unit": "%w/v", "vol": 100.0, "v_unit": "mL", "expected_status": "miscible" },
+    { "ingredient": "Folic Acid", "conc": 1.0, "c_unit": "M (mol/L)", "vol": 100.0, "v_unit": "mL", "expected_status": "exceeded" }
+  ],
+  "dilution_cases": [
+    { "c1": 10.0, "c1_unit": "M", "v1": 0.0, "v1_unit": "mL", "c2": 1.0, "c2_unit": "mM", "v2": 100.0, "v2_unit": "mL", "expected_v1_ml": "0.0100" },
+    { "c1": 1.0, "c1_unit": "mM", "v1": 0.0, "v1_unit": "mL", "c2": 10.0, "c2_unit": "mM", "v2": 100.0, "v2_unit": "mL", "expected_error": true }
+  ],
+  "buffer_cases": [
+    { "system": "Acetate (pH 3.6 – 5.6)", "ph": 4.8, "conc": 100, "vol": 100, "pka": 4.76 },
+    { "system": "Phosphate (pH 5.8 – 8.0)", "ph": 7.2, "conc": 100, "vol": 100, "pka": 7.20 },
+    { "system": "Tris-HCl (pH 7.0 – 9.0)", "ph": 8.1, "conc": 50, "vol": 250, "pka": 8.06 }
+  ],
+  "reaction_pairs": [
+    { "a": "Hydrochloric Acid", "b": "Sodium Hydroxide", "expected_type": "Acid-Base Neutralisation" },
+    { "a": "Sodium Azide", "b": "Hydrochloric Acid", "expected_type": "Extremely Dangerous Acid-Azide Reaction" },
+    { "a": "Acetonitrile", "b": "Magnesium Sulfate", "expected_type": "Salting-Out Extraction (QuEChERS)" }
+  ],
+  "viewports": [
+    { "name": "desktop", "width": 1920, "height": 1080 },
+    { "name": "laptop", "width": 1366, "height": 768 },
+    { "name": "tablet", "width": 768, "height": 1024 },
+    { "name": "mobile", "width": 390, "height": 844 }
+  ]
+}

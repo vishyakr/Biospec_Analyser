@@ -1,0 +1,18 @@
+[
+  {
+    "execution_id": "local-manual",
+    "timestamp": "2026-12-11T07:26:39.652194+00:00",
+    "commit_sha": "unknown",
+    "branch": "unknown",
+    "build_status": "PASSED",
+    "deploy_status": "BLOCKED",
+    "total_tests": 470,
+    "executed": 0,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 447,
+    "pass_percentage": 0.0,
+    "duration_sec": 0
+  }
+]

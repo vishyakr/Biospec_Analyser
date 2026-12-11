@@ -1,0 +1,111 @@
+Test ID: UI-028
+Test Name: Risk Heatmap Lookup tab renders 5 horizontal progress bars per match
+Timestamp: 2026-12-11T10:26:44.102332+00:00
+Page URL: http://localhost:5173/#/risk-heatmap
+Exception: AssertionError
+Screenshots: ['C:\\Users\\vishy\\OneDrive\\Desktop\\Python Work\\app\\automation\\screenshots\\UI-028_phase8-full-suite_Risk_Heatmap_Lookup_tab_renders_5_horizontal_progress_bars_p_20261211T102643Z.png', 'C:\\Users\\vishy\\OneDrive\\Desktop\\Python Work\\app\\automation\\Test Results\\Screenshots\\UI-028_phase8-full-suite_Risk_Heatmap_Lookup_tab_renders_5_horizontal_progress_bars_p_20261211T102643Z.png']
+
+--- Browser Console Logs ---
+[DEBUG] (console-api) http://localhost:5173/@vite/client 788:8 "[vite] connecting..."
+[DEBUG] (console-api) http://localhost:5173/@vite/client 911:14 "[vite] connected."
+[INFO] (console-api) http://localhost:5173/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=85e11d54 21606:24 "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools" "font-weight:bold"
+
+--- Python Stack Trace ---
+case = {'test_id': 'UI-028', 'category': 'UI Validation', 'module': 'Risk Heatmap', 'test_name': 'Risk Heatmap Lookup tab renders 5 horizontal progress bars per match', ...}
+authenticated_driver = <selenium.webdriver.chrome.webdriver.WebDriver (session="d1b0d8d943df4963836e561bdc85abc2")>
+live_base_url = 'http://localhost:5173/'
+
+    @pytest.mark.parametrize("case", CASES, ids=[c["test_id"] for c in CASES])
+    def test_ui_validation(case, authenticated_driver, live_base_url):
+        drv = authenticated_driver
+        p = case["params"]
+        kind = p["kind"]
+    
+        if kind == "doc_title":
+            assert "Labmetrica" in drv.title
+        elif kind == "overview_basics":
+            ov = OverviewPage(drv, live_base_url)
+            assert ov.get_page_heading() == "Labmetrica"
+        elif kind == "overview_filters":
+            btns = drv.find_elements(By.CSS_SELECTOR, ".filter-pill-group .filter-pill")
+            assert [b.text.strip() for b in btns] == ["ALL", "DANGER", "WARNING", "SAFE", "INFO", "UNKNOWN"]
+        elif kind == "overview_metrics":
+            ov = OverviewPage(drv, live_base_url)
+            assert len(ov.get_metric_values()) == 4
+        elif kind == "overview_charts":
+            ov = OverviewPage(drv, live_base_url)
+            assert ov.chart_count() == 3
+        elif kind == "overview_table_96":
+            ov = OverviewPage(drv, live_base_url)
+            assert ov.row_count() == 96
+        elif kind.startswith("overview_filter_"):
+            ov = OverviewPage(drv, live_base_url)
+            target = kind.replace("overview_filter_", "").upper()
+            ov.select_hazard_filter(target)
+            assert ov.row_count() == 96 if target == "ALL" else ov.row_count() > 0
+        elif kind in {"ing_basics", "ing_hero", "ing_metrics", "ing_notes"}:
+            ip = IngredientsPage(drv, live_base_url)
+            ip.open()
+            if kind == "ing_basics":
+                assert ip.get_page_heading() == "Ingredient Detail"
+            elif kind == "ing_hero":
+                assert ip.get_detail_name() and ip.get_detail_hazard()
+            elif kind == "ing_metrics":
+                assert len(ip.get_metric_values()) == 5
+            else:
+                assert len(ip.get_safety_notes()) >= 3
+        elif kind in {"form_ui", "form_empty", "form_populated"}:
+            fp = FormulationPage(drv, live_base_url)
+            fp.open()
+            if kind == "form_ui":
+                assert fp.get_page_heading() == "Formulation Builder"
+            elif kind == "form_empty":
+                assert any("No ingredients added" in a for a in fp.get_alerts())
+            else:
+                fp.add_ingredient("Ethanol", 10, "ml")
+                assert len(fp.get_metric_values()) == 4
+        elif kind in {"analysis_ui", "analysis_summary"}:
+            ap = AnalysisPage(drv, live_base_url)
+            ap.open()
+            if kind == "analysis_ui":
+                assert len(drv.find_elements(By.CSS_SELECTOR, ".multiselect")) == 2
+            else:
+                assert len(ap.get_metric_values()) == 3
+        elif kind in {"datasets_ui", "datasets_dropzone"}:
+            dp = DatasetsPage(drv, live_base_url)
+            dp.open()
+            if kind == "datasets_ui":
+                assert "name, formula" in drv.find_element(By.CSS_SELECTOR, ".formula-block").text
+            else:
+                assert len(drv.find_elements(By.CSS_SELECTOR, ".file-drop")) == 1
+        elif kind in {"profiler_empty", "profiler_card", "profiler_no_match"}:
+            pp = ProfilerPage(drv, live_base_url)
+            pp.open()
+            if kind == "profiler_empty":
+                assert len(drv.find_elements(*pp.EMPTY_HERO)) == 1
+            elif kind == "profiler_card":
+                pp.search("Ethanol")
+                assert pp.card_count() >= 1
+            else:
+                pp.search("NO_SUCH_COMPOUND_XYZ")
+                assert any("No ingredient found" in a for a in pp.get_alerts())
+        elif kind in {"heatmap_tabs", "heatmap_table", "heatmap_topn", "heatmap_lookup_bars"}:
+            hp = RiskHeatmapPage(drv, live_base_url)
+            hp.open()
+            if kind == "heatmap_tabs":
+                assert len(drv.find_elements(By.CSS_SELECTOR, ".tab-btn")) == 2
+            elif kind == "heatmap_table":
+                assert len(drv.find_elements(By.CSS_SELECTOR, ".heatmap-colorbar")) == 1
+            elif kind == "heatmap_topn":
+                assert hp.heatmap_row_count() == 30
+            else:
+                hp.switch_to_lookup()
+                hp.lookup_ingredient("Ethanol")
+>               assert len(drv.find_elements(By.CSS_SELECTOR, ".risk-bar-row")) == 5
+E               assert 20 == 5
+E                +  where 20 = len([<selenium.webdriver.remote.webelement.WebElement (session="d1b0d8d943df4963836e561bdc85abc2", element="f.36CA828A1C05...43df4963836e561bdc85abc2", element="f.36CA828A1C05ED0CBF6B99631A85BE9B.d.974B07CB1ADF42436F2ED5964D803D4B.e.26")>, ...])
+E                +    where [<selenium.webdriver.remote.webelement.WebElement (session="d1b0d8d943df4963836e561bdc85abc2", element="f.36CA828A1C05...43df4963836e561bdc85abc2", element="f.36CA828A1C05ED0CBF6B99631A85BE9B.d.974B07CB1ADF42436F2ED5964D803D4B.e.26")>, ...] = find_elements('css selector', '.risk-bar-row')
+E                +      where find_elements = <selenium.webdriver.chrome.webdriver.WebDriver (session="d1b0d8d943df4963836e561bdc85abc2")>.find_elements
+E                +      and   'css selector' = By.CSS_SELECTOR
+
+tests\test_ui_validation.py:108: AssertionError

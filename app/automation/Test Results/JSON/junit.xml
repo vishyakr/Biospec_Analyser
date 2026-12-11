@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="4" skipped="31" tests="470" time="489.295" timestamp="2026-12-11T13:19:01.547353+03:00" hostname="VishOmen"><testcase classname="tests.test_authentication" name="test_authentication[AUTH-010]" time="3.838" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-039]" time="2.911"><skipped type="pytest.skip" message="NOT_APPLICABLE::No remember-me checkbox exists on LoginPage.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::No remember-me checkbox exists on LoginPage.</skipped></testcase><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-028]" time="3.914" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-001]" time="3.571" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-040]" time="3.069"><skipped type="pytest.skip" message="NOT_APPLICABLE::Users cannot self-delete accounts in LabMetrica.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Users cannot self-delete accounts in LabMetrica.</skipped></testcase><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-002]" time="3.252" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-011]" time="4.121" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-029]" time="4.200" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-001]" time="4.012" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-003]" time="2.796" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-012]" time="3.912" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-030]" time="3.959" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-004]" time="3.815" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-002]" time="4.001" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-013]" time="3.965" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-031]" time="3.964" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-005]" time="3.947" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-003]" time="3.994" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-032]" time="3.496" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-014]" time="3.947" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-006]" time="3.908" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-004]" time="3.983" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-033]" time="3.956" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-015]" time="4.534" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-007]" time="4.205" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-005]" time="3.631" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-034]" time="3.967" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-016]" time="4.011" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-008]" time="3.395" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-006]" time="3.942" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-035]" time="4.091" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-017]" time="3.357" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-009]" time="3.499" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-007]" time="4.195" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-036]" time="3.084"><skipped type="pytest.skip" message="NOT_APPLICABLE::Custom RBAC role creation UI does not exist (roles are fixed ADMINS set).">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Custom RBAC role creation UI does not exist (roles are fixed ADMINS set).</skipped></testcase><testcase classname="tests.test_authentication" name="test_authentication[AUTH-018]" time="3.397" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-010]" time="4.001" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-008]" time="3.998" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-037]" time="2.579"><skipped type="pytest.skip" message="NOT_APPLICABLE::Multi-tenant organization switching does not exist in LabMetrica.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Multi-tenant organization switching does not exist in LabMetrica.</skipped></testcase><testcase classname="tests.test_authentication" name="test_authentication[AUTH-019]" time="3.279" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-011]" time="3.922" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-038]" time="3.021"><skipped type="pytest.skip" message="NOT_APPLICABLE::Per-ingredient ACL editing is not implemented in LabMetrica.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Per-ingredient ACL editing is not implemented in LabMetrica.</skipped></testcase><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-009]" time="3.948" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-020]" time="3.058" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-039]" time="3.065"><skipped type="pytest.skip" message="NOT_APPLICABLE::API bearer token / API key generation page does not exist.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::API bearer token / API key generation page does not exist.</skipped></testcase><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-012]" time="4.030" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-021]" time="2.531" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-010]" time="3.997" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-040]" time="3.005"><skipped type="pytest.skip" message="NOT_APPLICABLE::Audit trail user impersonation feature does not exist.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Audit trail user impersonation feature does not exist.</skipped></testcase><testcase classname="tests.test_authentication" name="test_authentication[AUTH-022]" time="3.006" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-013]" time="3.904" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-011]" time="3.920" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-023]" time="3.128" /><testcase classname="tests.test_crud" name="test_crud[CRUD-001]" time="4.088" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-014]" time="4.007" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-012]" time="4.111" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-024]" time="3.070" /><testcase classname="tests.test_crud" name="test_crud[CRUD-002]" time="4.227" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-015]" time="4.153" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-025]" time="2.562" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-013]" time="4.089" /><testcase classname="tests.test_crud" name="test_crud[CRUD-003]" time="4.349" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-026]" time="3.264"><skipped type="pytest.skip" message="BLOCKED::Google OAuth test configuration / API_BASE_URL not configured.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:30: BLOCKED::Google OAuth test configuration / API_BASE_URL not configured.</skipped></testcase><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-016]" time="3.729" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-014]" time="3.825" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-027]" time="3.283" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-017]" time="2.863" /><testcase classname="tests.test_crud" name="test_crud[CRUD-004]" time="4.292" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-015]" time="3.996" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-028]" time="2.994" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-018]" time="3.999" /><testcase classname="tests.test_crud" name="test_crud[CRUD-005]" time="4.140" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-029]" time="3.038"><skipped type="pytest.skip" message="BLOCKED::Google OAuth interactive login cannot bypass Google security controls without dedicated test OAuth bypass.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:30: BLOCKED::Google OAuth interactive login cannot bypass Google security controls without dedicated test OAuth bypass.</skipped></testcase><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-016]" time="4.029" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-019]" time="3.388" /><testcase classname="tests.test_crud" name="test_crud[CRUD-006]" time="4.254" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-030]" time="4.597" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-017]" time="3.990" /><testcase classname="tests.test_accessibility" name="test_accessibility[A11Y-020]" time="4.033" /><testcase classname="tests.test_crud" name="test_crud[CRUD-007]" time="3.556" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-031]" time="18.575"><failure message="selenium.common.exceptions.TimeoutException: Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff640592c85]&#10;&#09;(No symbol) [0x7ff640494b20]&#10;&#09;(No symbol) [0x7ff640304313]&#10;&#09;(No symbol) [0x7ff640b0fb11]&#10;&#09;(No symbol) [0x7ff640b0fd6c]&#10;&#09;(No symbol) [0x7ff640b3e117]&#10;&#09;(No symbol) [0x7ff640338551]&#10;&#09;(No symbol) [0x7ff64031d3f1]&#10;&#09;(No symbol) [0x7ff64031e723]&#10;&#09;(No symbol) [0x7ff6409f6cdf]&#10;&#09;(No symbol) [0x7ff640a183b8]&#10;&#09;(No symbol) [0x7ff640a0ca88]&#10;&#09;(No symbol) [0x7ff6406baede]&#10;&#09;(No symbol) [0x7ff6404a4003]&#10;&#09;(No symbol) [0x7ff64049ebd4]&#10;&#09;(No symbol) [0x7ff64049ed64]&#10;&#09;(No symbol) [0x7ff64048796c]&#10;&#09;(No symbol) [0x7ffc904bdda7]&#10;&#09;(No symbol) [0x7ffc91ff9c6c]">case = {'test_id': 'AUTH-031', 'category': 'Authentication', 'module': 'Authentication', 'test_name': 'Login form prevents SQL-injection string in email input', ...}
+driver = &lt;selenium.webdriver.chrome.webdriver.WebDriver (session="9ea08cf6f563c9745fabf9f44787d032")&gt;
+live_base_url = 'http://localhost:5173/'
+
+    @pytest.mark.parametrize("case", CASES, ids=[c["test_id"] for c in CASES])
+    def test_authentication(case, driver, live_base_url):
+        p = case["params"]
+        kind = p["kind"]
+    
+        if case.get("default_status") == "NOT_APPLICABLE":
+            mark_not_applicable(case["unsupported_reason"])
+        if case.get("default_status") == "BLOCKED":
+            mark_blocked(case["unsupported_reason"])
+        if p.get("requires_backend") and not is_backend_configured():
+            mark_blocked("API_BASE_URL is not configured; backend authentication endpoint cannot be verified.")
+        if p.get("requires_oauth") and not (Settings.GOOGLE_TEST_USER and is_backend_configured()):
+            mark_blocked("Google OAuth test configuration / API_BASE_URL not configured.")
+    
+        login = LoginPage(driver, live_base_url)
+    
+        if kind == "login_render":
+            login.open_root()
+            assert login.is_loaded()
+            assert "Labmetrica" in driver.page_source
+        elif kind == "login_submit_btn":
+            login.open_root()
+            assert driver.find_element(*login.SUBMIT_BTN).is_enabled()
+        elif kind == "login_chips":
+            login.open_root()
+            chips = driver.find_elements(By.CSS_SELECTOR, ".chip-btn")
+            assert len(chips) &gt;= 2
+        elif kind == "login_empty_email":
+            login.open_root()
+            driver.find_element(*login.SUBMIT_BTN).click()
+            assert login.is_loaded()
+        elif kind == "login_malformed_email":
+            login.open_root()
+            login.login_with_email(p["email"])
+            assert login.is_loaded()
+        elif kind == "login_valid":
+            login.open_root()
+            login.login_with_email(p["email"])
+            wait_visible(driver, (By.CSS_SELECTOR, ".sidebar-nav"))
+        elif kind == "login_chip_click":
+            login.open_root()
+            login.click_quick_login_chip(p["email"])
+            wait_visible(driver, (By.CSS_SELECTOR, ".sidebar-nav"))
+        elif kind == "login_denied":
+            login.open_root()
+            login.login_with_email(p["email"])
+&gt;           err = login.get_error_message()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_authentication.py:60: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+pages\login_page.py:29: in get_error_message
+    return wait_visible(self.driver, self.ERROR_BANNER).text.strip()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+utils\wait_utils.py:7: in wait_visible
+    return WebDriverWait(driver, timeout or Settings.EXPLICIT_WAIT_SEC).until(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;selenium.webdriver.support.wait.WebDriverWait (session="9ea08cf6f563c9745fabf9f44787d032")&gt;
+method = &lt;function visibility_of_element_located.&lt;locals&gt;._predicate at 0x0000022486645C70&gt;
+message = ''
+
+    def until(self, method: Callable[[D], Literal[False] | T], message: str = "") -&gt; T:
+        """Wait until the method returns a value that is not False.
+    
+        Calls the method provided with the driver as an argument until the
+        return value does not evaluate to ``False``.
+    
+        Args:
+            method: A callable object that takes a WebDriver instance as an
+                argument.
+            message: Optional message for TimeoutException.
+    
+        Returns:
+            The result of the last call to `method`.
+    
+        Raises:
+            TimeoutException: If 'method' does not return a truthy value within
+                the WebDriverWait object's timeout.
+    
+        Example:
+            &gt;&gt;&gt; from selenium.webdriver.common.by import By
+            &gt;&gt;&gt; from selenium.webdriver.support.wait import WebDriverWait
+            &gt;&gt;&gt; from selenium.webdriver.support import expected_conditions as EC
+            &gt;&gt;&gt;
+            &gt;&gt;&gt; # Wait until an element is visible on the page
+            &gt;&gt;&gt; wait = WebDriverWait(driver, 10)
+            &gt;&gt;&gt; element = wait.until(EC.visibility_of_element_located((By.ID, "exampleId")))
+            &gt;&gt;&gt; print(element.text)
+        """
+        screen = None
+        stacktrace = None
+    
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            if time.monotonic() &gt; end_time:
+                break
+            time.sleep(self._poll)
+&gt;       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message: 
+E       Stacktrace:
+E       Symbols not available. Dumping unresolved backtrace:
+E       	(No symbol) [0x7ff640592c85]
+E       	(No symbol) [0x7ff640494b20]
+E       	(No symbol) [0x7ff640304313]
+E       	(No symbol) [0x7ff640b0fb11]
+E       	(No symbol) [0x7ff640b0fd6c]
+E       	(No symbol) [0x7ff640b3e117]
+E       	(No symbol) [0x7ff640338551]
+E       	(No symbol) [0x7ff64031d3f1]
+E       	(No symbol) [0x7ff64031e723]
+E       	(No symbol) [0x7ff6409f6cdf]
+E       	(No symbol) [0x7ff640a183b8]
+E       	(No symbol) [0x7ff640a0ca88]
+E       	(No symbol) [0x7ff6406baede]
+E       	(No symbol) [0x7ff6404a4003]
+E       	(No symbol) [0x7ff64049ebd4]
+E       	(No symbol) [0x7ff64049ed64]
+E       	(No symbol) [0x7ff64048796c]
+E       	(No symbol) [0x7ffc904bdda7]
+E       	(No symbol) [0x7ffc91ff9c6c]
+
+C:\Users\vishy\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\support\wait.py:121: TimeoutException</failure></testcase><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-018]" time="4.039" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-001]" time="3.354" /><testcase classname="tests.test_crud" name="test_crud[CRUD-008]" time="4.135" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-019]" time="4.040" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-002]" time="3.355" /><testcase classname="tests.test_crud" name="test_crud[CRUD-009]" time="4.009" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-003]" time="3.299" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-020]" time="3.543" /><testcase classname="tests.test_crud" name="test_crud[CRUD-010]" time="4.182" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-004]" time="3.324" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-021]" time="3.965" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-005]" time="3.447" /><testcase classname="tests.test_crud" name="test_crud[CRUD-011]" time="3.679" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-022]" time="4.019" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-006]" time="3.525" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-032]" time="18.046"><failure message="selenium.common.exceptions.TimeoutException: Message: &#10;Stacktrace:&#10;Symbols not available. Dumping unresolved backtrace:&#10;&#09;(No symbol) [0x7ff640592c85]&#10;&#09;(No symbol) [0x7ff640494b20]&#10;&#09;(No symbol) [0x7ff640304313]&#10;&#09;(No symbol) [0x7ff640b0fb11]&#10;&#09;(No symbol) [0x7ff640b0fd6c]&#10;&#09;(No symbol) [0x7ff640b3e117]&#10;&#09;(No symbol) [0x7ff640338551]&#10;&#09;(No symbol) [0x7ff64031d3f1]&#10;&#09;(No symbol) [0x7ff64031e723]&#10;&#09;(No symbol) [0x7ff6409f6cdf]&#10;&#09;(No symbol) [0x7ff640a183b8]&#10;&#09;(No symbol) [0x7ff640a0ca88]&#10;&#09;(No symbol) [0x7ff6406baede]&#10;&#09;(No symbol) [0x7ff6404a4003]&#10;&#09;(No symbol) [0x7ff64049ebd4]&#10;&#09;(No symbol) [0x7ff64049ed64]&#10;&#09;(No symbol) [0x7ff64048796c]&#10;&#09;(No symbol) [0x7ffc904bdda7]&#10;&#09;(No symbol) [0x7ffc91ff9c6c]">case = {'test_id': 'AUTH-032', 'category': 'Authentication', 'module': 'Authentication', 'test_name': 'Login form prevents XSS payload in email input', ...}
+driver = &lt;selenium.webdriver.chrome.webdriver.WebDriver (session="d73bf819d411130b628bb87cf9083d5e")&gt;
+live_base_url = 'http://localhost:5173/'
+
+    @pytest.mark.parametrize("case", CASES, ids=[c["test_id"] for c in CASES])
+    def test_authentication(case, driver, live_base_url):
+        p = case["params"]
+        kind = p["kind"]
+    
+        if case.get("default_status") == "NOT_APPLICABLE":
+            mark_not_applicable(case["unsupported_reason"])
+        if case.get("default_status") == "BLOCKED":
+            mark_blocked(case["unsupported_reason"])
+        if p.get("requires_backend") and not is_backend_configured():
+            mark_blocked("API_BASE_URL is not configured; backend authentication endpoint cannot be verified.")
+        if p.get("requires_oauth") and not (Settings.GOOGLE_TEST_USER and is_backend_configured()):
+            mark_blocked("Google OAuth test configuration / API_BASE_URL not configured.")
+    
+        login = LoginPage(driver, live_base_url)
+    
+        if kind == "login_render":
+            login.open_root()
+            assert login.is_loaded()
+            assert "Labmetrica" in driver.page_source
+        elif kind == "login_submit_btn":
+            login.open_root()
+            assert driver.find_element(*login.SUBMIT_BTN).is_enabled()
+        elif kind == "login_chips":
+            login.open_root()
+            chips = driver.find_elements(By.CSS_SELECTOR, ".chip-btn")
+            assert len(chips) &gt;= 2
+        elif kind == "login_empty_email":
+            login.open_root()
+            driver.find_element(*login.SUBMIT_BTN).click()
+            assert login.is_loaded()
+        elif kind == "login_malformed_email":
+            login.open_root()
+            login.login_with_email(p["email"])
+            assert login.is_loaded()
+        elif kind == "login_valid":
+            login.open_root()
+            login.login_with_email(p["email"])
+            wait_visible(driver, (By.CSS_SELECTOR, ".sidebar-nav"))
+        elif kind == "login_chip_click":
+            login.open_root()
+            login.click_quick_login_chip(p["email"])
+            wait_visible(driver, (By.CSS_SELECTOR, ".sidebar-nav"))
+        elif kind == "login_denied":
+            login.open_root()
+            login.login_with_email(p["email"])
+&gt;           err = login.get_error_message()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_authentication.py:60: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+pages\login_page.py:29: in get_error_message
+    return wait_visible(self.driver, self.ERROR_BANNER).text.strip()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+utils\wait_utils.py:7: in wait_visible
+    return WebDriverWait(driver, timeout or Settings.EXPLICIT_WAIT_SEC).until(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;selenium.webdriver.support.wait.WebDriverWait (session="d73bf819d411130b628bb87cf9083d5e")&gt;
+method = &lt;function visibility_of_element_located.&lt;locals&gt;._predicate at 0x0000022486647690&gt;
+message = ''
+
+    def until(self, method: Callable[[D], Literal[False] | T], message: str = "") -&gt; T:
+        """Wait until the method returns a value that is not False.
+    
+        Calls the method provided with the driver as an argument until the
+        return value does not evaluate to ``False``.
+    
+        Args:
+            method: A callable object that takes a WebDriver instance as an
+                argument.
+            message: Optional message for TimeoutException.
+    
+        Returns:
+            The result of the last call to `method`.
+    
+        Raises:
+            TimeoutException: If 'method' does not return a truthy value within
+                the WebDriverWait object's timeout.
+    
+        Example:
+            &gt;&gt;&gt; from selenium.webdriver.common.by import By
+            &gt;&gt;&gt; from selenium.webdriver.support.wait import WebDriverWait
+            &gt;&gt;&gt; from selenium.webdriver.support import expected_conditions as EC
+            &gt;&gt;&gt;
+            &gt;&gt;&gt; # Wait until an element is visible on the page
+            &gt;&gt;&gt; wait = WebDriverWait(driver, 10)
+            &gt;&gt;&gt; element = wait.until(EC.visibility_of_element_located((By.ID, "exampleId")))
+            &gt;&gt;&gt; print(element.text)
+        """
+        screen = None
+        stacktrace = None
+    
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            if time.monotonic() &gt; end_time:
+                break
+            time.sleep(self._poll)
+&gt;       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message: 
+E       Stacktrace:
+E       Symbols not available. Dumping unresolved backtrace:
+E       	(No symbol) [0x7ff640592c85]
+E       	(No symbol) [0x7ff640494b20]
+E       	(No symbol) [0x7ff640304313]
+E       	(No symbol) [0x7ff640b0fb11]
+E       	(No symbol) [0x7ff640b0fd6c]
+E       	(No symbol) [0x7ff640b3e117]
+E       	(No symbol) [0x7ff640338551]
+E       	(No symbol) [0x7ff64031d3f1]
+E       	(No symbol) [0x7ff64031e723]
+E       	(No symbol) [0x7ff6409f6cdf]
+E       	(No symbol) [0x7ff640a183b8]
+E       	(No symbol) [0x7ff640a0ca88]
+E       	(No symbol) [0x7ff6406baede]
+E       	(No symbol) [0x7ff6404a4003]
+E       	(No symbol) [0x7ff64049ebd4]
+E       	(No symbol) [0x7ff64049ed64]
+E       	(No symbol) [0x7ff64048796c]
+E       	(No symbol) [0x7ffc904bdda7]
+E       	(No symbol) [0x7ffc91ff9c6c]
+
+C:\Users\vishy\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\support\wait.py:121: TimeoutException</failure></testcase><testcase classname="tests.test_crud" name="test_crud[CRUD-012]" time="3.899" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-023]" time="3.922" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-007]" time="3.858" /><testcase classname="tests.test_crud" name="test_crud[CRUD-013]" time="4.356" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-024]" time="3.891" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-008]" time="3.842" /><testcase classname="tests.test_crud" name="test_crud[CRUD-014]" time="4.478" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-025]" time="4.033" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-009]" time="3.344" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-026]" time="3.582" /><testcase classname="tests.test_crud" name="test_crud[CRUD-015]" time="4.681" /><testcase classname="tests.test_crud" name="test_crud[CRUD-017]" time="5.637" /><testcase classname="tests.test_authorization" name="test_authorization[AUTHZ-027]" time="4.048" /><testcase classname="tests.test_crud" name="test_crud[CRUD-016]" time="5.475" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-033]" time="3.810" /><testcase classname="tests.test_crud" name="test_crud[CRUD-018]" time="4.902" /><testcase classname="tests.test_forms" name="test_forms[FORM-007]" time="3.972" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-034]" time="4.032" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-010]" time="4.140" /><testcase classname="tests.test_crud" name="test_crud[CRUD-019]" time="5.474" /><testcase classname="tests.test_forms" name="test_forms[FORM-008]" time="4.109" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-035]" time="2.558"><skipped type="pytest.skip" message="NOT_APPLICABLE::LabMetrica restricts access to an allowlist / Google OAuth; no self-registration feature exists.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::LabMetrica restricts access to an allowlist / Google OAuth; no self-registration feature exists.</skipped></testcase><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-011]" time="3.833" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-036]" time="3.025"><skipped type="pytest.skip" message="NOT_APPLICABLE::No password-based authentication or reset workflow exists in LabMetrica.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::No password-based authentication or reset workflow exists in LabMetrica.</skipped></testcase><testcase classname="tests.test_forms" name="test_forms[FORM-009]" time="4.178" /><testcase classname="tests.test_crud" name="test_crud[CRUD-020]" time="5.014" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-012]" time="4.176" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-037]" time="2.517"><skipped type="pytest.skip" message="NOT_APPLICABLE::Authentication does not use local passwords.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Authentication does not use local passwords.</skipped></testcase><testcase classname="tests.test_forms" name="test_forms[FORM-010]" time="4.165" /><testcase classname="tests.test_authentication" name="test_authentication[AUTH-038]" time="3.158"><skipped type="pytest.skip" message="NOT_APPLICABLE::MFA is delegated to Google OAuth provider.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::MFA is delegated to Google OAuth provider.</skipped></testcase><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-013]" time="4.248" /><testcase classname="tests.test_crud" name="test_crud[CRUD-021]" time="5.401" /><testcase classname="tests.test_forms" name="test_forms[FORM-011]" time="4.185" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-014]" time="3.495" /><testcase classname="tests.test_forms" name="test_forms[FORM-040]" time="4.227" /><testcase classname="tests.test_crud" name="test_crud[CRUD-022]" time="5.507" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-015]" time="2.613" /><testcase classname="tests.test_forms" name="test_forms[FORM-012]" time="3.667" /><testcase classname="tests.test_forms" name="test_forms[FORM-041]" time="4.278" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-016]" time="3.067" /><testcase classname="tests.test_forms" name="test_forms[FORM-013]" time="4.253" /><testcase classname="tests.test_forms" name="test_forms[FORM-042]" time="3.722" /><testcase classname="tests.test_crud" name="test_crud[CRUD-023]" time="5.482" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-017]" time="3.130" /><testcase classname="tests.test_forms" name="test_forms[FORM-014]" time="4.287" /><testcase classname="tests.test_forms" name="test_forms[FORM-043]" time="4.088" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-018]" time="3.353" /><testcase classname="tests.test_crud" name="test_crud[CRUD-024]" time="5.094" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-019]" time="3.222" /><testcase classname="tests.test_forms" name="test_forms[FORM-015]" time="4.014" /><testcase classname="tests.test_forms" name="test_forms[FORM-044]" time="4.326" /><testcase classname="tests.test_crud" name="test_crud[CRUD-025]" time="5.504" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-020]" time="4.132" /><testcase classname="tests.test_forms" name="test_forms[FORM-045]" time="3.942" /><testcase classname="tests.test_forms" name="test_forms[FORM-016]" time="4.426" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-001]" time="4.302" /><testcase classname="tests.test_crud" name="test_crud[CRUD-026]" time="6.457" /><testcase classname="tests.test_forms" name="test_forms[FORM-046]" time="4.661" /><testcase classname="tests.test_forms" name="test_forms[FORM-017]" time="4.675" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-002]" time="4.190" /><testcase classname="tests.test_forms" name="test_forms[FORM-047]" time="4.194" /><testcase classname="tests.test_forms" name="test_forms[FORM-018]" time="4.100" /><testcase classname="tests.test_crud" name="test_crud[CRUD-027]" time="6.389" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-003]" time="3.556" /><testcase classname="tests.test_forms" name="test_forms[FORM-019]" time="3.790" /><testcase classname="tests.test_forms" name="test_forms[FORM-048]" time="4.097" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-004]" time="4.308" /><testcase classname="tests.test_crud" name="test_crud[CRUD-028]" time="5.773" /><testcase classname="tests.test_forms" name="test_forms[FORM-020]" time="4.375" /><testcase classname="tests.test_forms" name="test_forms[FORM-049]" time="4.470" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-005]" time="4.571" /><testcase classname="tests.test_forms" name="test_forms[FORM-021]" time="3.928" /><testcase classname="tests.test_forms" name="test_forms[FORM-050]" time="4.055" /><testcase classname="tests.test_crud" name="test_crud[CRUD-029]" time="5.824" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-006]" time="4.071" /><testcase classname="tests.test_forms" name="test_forms[FORM-022]" time="4.086" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-001]" time="4.131" /><testcase classname="tests.test_crud" name="test_crud[CRUD-030]" time="6.198" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-007]" time="4.252" /><testcase classname="tests.test_forms" name="test_forms[FORM-023]" time="4.224" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-002]" time="4.130" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-008]" time="4.270" /><testcase classname="tests.test_forms" name="test_forms[FORM-024]" time="4.142" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-003]" time="4.131" /><testcase classname="tests.test_crud" name="test_crud[CRUD-031]" time="5.761" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-009]" time="4.152" /><testcase classname="tests.test_forms" name="test_forms[FORM-025]" time="4.242" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-004]" time="3.992" /><testcase classname="tests.test_crud" name="test_crud[CRUD-032]" time="6.296" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-010]" time="4.600" /><testcase classname="tests.test_forms" name="test_forms[FORM-026]" time="4.134" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-005]" time="4.106" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-011]" time="4.784" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-006]" time="4.189" /><testcase classname="tests.test_forms" name="test_forms[FORM-027]" time="4.566" /><testcase classname="tests.test_crud" name="test_crud[CRUD-033]" time="6.069" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-012]" time="3.974" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-007]" time="4.505" /><testcase classname="tests.test_forms" name="test_forms[FORM-028]" time="4.490" /><testcase classname="tests.test_crud" name="test_crud[CRUD-034]" time="6.613" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-013]" time="4.042" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-008]" time="4.120" /><testcase classname="tests.test_forms" name="test_forms[FORM-029]" time="4.214" /><testcase classname="tests.test_forms" name="test_forms[FORM-030]" time="3.919" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-014]" time="4.822" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-009]" time="4.465" /><testcase classname="tests.test_crud" name="test_crud[CRUD-035]" time="6.326" /><testcase classname="tests.test_forms" name="test_forms[FORM-031]" time="4.415" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-010]" time="4.119" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-015]" time="4.088" /><testcase classname="tests.test_crud" name="test_crud[CRUD-036]" time="3.852"><skipped type="pytest.skip" message="BLOCKED::Merging into main ingredients DB mutates shared server files; requires isolated test DB environment.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:30: BLOCKED::Merging into main ingredients DB mutates shared server files; requires isolated test DB environment.</skipped></testcase><testcase classname="tests.test_forms" name="test_forms[FORM-032]" time="3.588" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-011]" time="4.212" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-016]" time="4.058" /><testcase classname="tests.test_crud" name="test_crud[CRUD-037]" time="3.839"><skipped type="pytest.skip" message="BLOCKED::Merging into main ingredients DB mutates shared server files; requires isolated test DB environment.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:30: BLOCKED::Merging into main ingredients DB mutates shared server files; requires isolated test DB environment.</skipped></testcase><testcase classname="tests.test_forms" name="test_forms[FORM-033]" time="4.103" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-012]" time="4.217" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-017]" time="4.123" /><testcase classname="tests.test_crud" name="test_crud[CRUD-038]" time="3.907"><skipped type="pytest.skip" message="BLOCKED::Merging into main ingredients DB mutates shared server files; requires isolated test DB environment.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:30: BLOCKED::Merging into main ingredients DB mutates shared server files; requires isolated test DB environment.</skipped></testcase><testcase classname="tests.test_forms" name="test_forms[FORM-034]" time="4.200" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-018]" time="4.088" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-013]" time="4.293" /><testcase classname="tests.test_crud" name="test_crud[CRUD-039]" time="3.995"><skipped type="pytest.skip" message="BLOCKED::Merging into main ingredients DB mutates shared server files; requires isolated test DB environment.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:30: BLOCKED::Merging into main ingredients DB mutates shared server files; requires isolated test DB environment.</skipped></testcase><testcase classname="tests.test_forms" name="test_forms[FORM-035]" time="4.236" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-014]" time="3.778" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-019]" time="3.952"><skipped type="pytest.skip" message="BLOCKED::Requires isolated disposable API backend to avoid mutating shared ingredients.csv during CI.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:30: BLOCKED::Requires isolated disposable API backend to avoid mutating shared ingredients.csv during CI.</skipped></testcase><testcase classname="tests.test_crud" name="test_crud[CRUD-040]" time="4.062"><skipped type="pytest.skip" message="BLOCKED::Merging into main ingredients DB mutates shared server files; requires isolated test DB environment.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:30: BLOCKED::Merging into main ingredients DB mutates shared server files; requires isolated test DB environment.</skipped></testcase><testcase classname="tests.test_forms" name="test_forms[FORM-036]" time="4.359" /><testcase classname="tests.test_file_upload" name="test_file_upload[UPL-020]" time="4.079" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-015]" time="4.250" /><testcase classname="tests.test_crud" name="test_crud[CRUD-041]" time="4.126"><skipped type="pytest.skip" message="NOT_APPLICABLE::Inline edit of master ingredient MW/pH on Overview is not supported.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Inline edit of master ingredient MW/pH on Overview is not supported.</skipped></testcase><testcase classname="tests.test_forms" name="test_forms[FORM-001]" time="4.223" /><testcase classname="tests.test_forms" name="test_forms[FORM-037]" time="4.521" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-016]" time="4.382" /><testcase classname="tests.test_crud" name="test_crud[CRUD-042]" time="3.437"><skipped type="pytest.skip" message="NOT_APPLICABLE::Deleting master ingredients from Overview table is not supported.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Deleting master ingredients from Overview table is not supported.</skipped></testcase><testcase classname="tests.test_forms" name="test_forms[FORM-002]" time="4.178" /><testcase classname="tests.test_forms" name="test_forms[FORM-038]" time="4.418" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-017]" time="4.505" /><testcase classname="tests.test_crud" name="test_crud[CRUD-043]" time="4.490"><skipped type="pytest.skip" message="NOT_APPLICABLE::Inline edit of single Formulation Builder row quantity is not supported (only Add &amp; Clear all).">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Inline edit of single Formulation Builder row quantity is not supported (only Add &amp; Clear all).</skipped></testcase><testcase classname="tests.test_forms" name="test_forms[FORM-003]" time="4.258" /><testcase classname="tests.test_forms" name="test_forms[FORM-039]" time="4.272" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-018]" time="4.225" /><testcase classname="tests.test_crud" name="test_crud[CRUD-044]" time="4.120"><skipped type="pytest.skip" message="NOT_APPLICABLE::Deleting individual rows from Formulation Builder table is not supported.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Deleting individual rows from Formulation Builder table is not supported.</skipped></testcase><testcase classname="tests.test_forms" name="test_forms[FORM-004]" time="4.411" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-019]" time="4.431" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-004]" time="4.416" /><testcase classname="tests.test_crud" name="test_crud[CRUD-045]" time="4.289"><skipped type="pytest.skip" message="NOT_APPLICABLE::Editing existing Stock Manager reagent lot/expiry/threshold after creation is not supported in UI.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Editing existing Stock Manager reagent lot/expiry/threshold after creation is not supported in UI.</skipped></testcase><testcase classname="tests.test_forms" name="test_forms[FORM-005]" time="4.111" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-020]" time="4.095" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-005]" time="4.219" /><testcase classname="tests.test_crud" name="test_crud[CRUD-046]" time="4.220"><skipped type="pytest.skip" message="NOT_APPLICABLE::Deleting individual rows from Stock Manager Usage Log is not supported (only Clear usage log).">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Deleting individual rows from Stock Manager Usage Log is not supported (only Clear usage log).</skipped></testcase><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-021]" time="3.777" /><testcase classname="tests.test_forms" name="test_forms[FORM-006]" time="4.404" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-006]" time="4.342" /><testcase classname="tests.test_crud" name="test_crud[CRUD-047]" time="4.279"><skipped type="pytest.skip" message="NOT_APPLICABLE::Renaming an existing Stock Manager reagent is not supported.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Renaming an existing Stock Manager reagent is not supported.</skipped></testcase><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-022]" time="4.352" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-026]" time="4.071" /><testcase classname="tests.test_crud" name="test_crud[CRUD-048]" time="4.071"><skipped type="pytest.skip" message="NOT_APPLICABLE::Creating custom buffer systems in Buffer Calculator is not supported.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Creating custom buffer systems in Buffer Calculator is not supported.</skipped></testcase><testcase classname="tests.test_navigation" name="test_navigation[NAV-007]" time="4.272" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-027]" time="4.169" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-023]" time="4.355" /><testcase classname="tests.test_crud" name="test_crud[CRUD-049]" time="4.024"><skipped type="pytest.skip" message="NOT_APPLICABLE::Editing Reaction Predictor database entries via UI is not supported.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Editing Reaction Predictor database entries via UI is not supported.</skipped></testcase><testcase classname="tests.test_navigation" name="test_navigation[NAV-008]" time="4.150" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-028]" time="3.718" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-024]" time="3.735" /><testcase classname="tests.test_crud" name="test_crud[CRUD-050]" time="3.690"><skipped type="pytest.skip" message="NOT_APPLICABLE::Editing Quick Profiler usage descriptions via UI is not supported.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Editing Quick Profiler usage descriptions via UI is not supported.</skipped></testcase><testcase classname="tests.test_navigation" name="test_navigation[NAV-009]" time="4.064" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-001]" time="4.065" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-029]" time="4.016" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-025]" time="4.252" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-010]" time="4.078" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-002]" time="4.038" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-030]" time="3.962" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-026]" time="3.835" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-011]" time="4.068" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-001]" time="3.883" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-003]" time="4.223" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-027]" time="4.194" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-012]" time="4.174" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-002]" time="4.032" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-004]" time="4.023" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-028]" time="4.194" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-013]" time="4.010" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-005]" time="3.440" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-003]" time="3.942" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-029]" time="4.017" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-014]" time="4.130" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-006]" time="4.039" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-004]" time="4.066" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-030]" time="3.773" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-015]" time="3.755" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-007]" time="4.354" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-005]" time="4.090" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-031]" time="4.150" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-016]" time="4.072" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-008]" time="4.294" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-006]" time="4.124" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-032]" time="3.626" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-017]" time="4.185" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-007]" time="3.445" /><testcase classname="tests.test_error_handling" name="test_error_handling[ERR-009]" time="4.079" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-033]" time="4.033" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-018]" time="4.178" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-008]" time="3.444" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-034]" time="4.115" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-019]" time="3.204" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-015]" time="4.074" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-009]" time="4.029" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-035]" time="4.106" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-016]" time="3.665" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-020]" time="4.102" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-010]" time="3.900" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-036]" time="3.960" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-017]" time="4.290" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-021]" time="4.216" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-011]" time="3.880" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-037]" time="4.379" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-018]" time="3.987" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-022]" time="4.203" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-012]" time="3.963" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-038]" time="4.087" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-019]" time="4.226" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-023]" time="4.102" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-013]" time="3.573" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-039]" time="4.369" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-020]" time="3.760" /><testcase classname="tests.test_performance_smoke" name="test_performance_smoke[PERF-014]" time="3.376" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-024]" time="4.195" /><testcase classname="tests.test_input_validation" name="test_input_validation[VAL-040]" time="3.850" /><testcase classname="tests.test_regression" name="test_regression[REG-001]" time="4.274" /><testcase classname="tests.test_regression" name="test_regression[REG-012]" time="4.430" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-025]" time="4.276" /><testcase classname="tests.test_regression" name="test_regression[REG-002]" time="4.417" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-001]" time="4.386" /><testcase classname="tests.test_regression" name="test_regression[REG-013]" time="4.416" /><testcase classname="tests.test_regression" name="test_regression[REG-027]" time="4.722" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-002]" time="4.161" /><testcase classname="tests.test_regression" name="test_regression[REG-003]" time="4.192" /><testcase classname="tests.test_regression" name="test_regression[REG-028]" time="3.778" /><testcase classname="tests.test_regression" name="test_regression[REG-014]" time="4.304" /><testcase classname="tests.test_navigation" name="test_navigation[NAV-003]" time="4.219" /><testcase classname="tests.test_regression" name="test_regression[REG-004]" time="4.251" /><testcase classname="tests.test_regression" name="test_regression[REG-029]" time="4.383" /><testcase classname="tests.test_regression" name="test_regression[REG-015]" time="4.811" /><testcase classname="tests.test_regression" name="test_regression[REG-040]" time="3.604" /><testcase classname="tests.test_regression" name="test_regression[REG-005]" time="3.949" /><testcase classname="tests.test_regression" name="test_regression[REG-030]" time="4.173" /><testcase classname="tests.test_regression" name="test_regression[REG-016]" time="4.009" /><testcase classname="tests.test_regression" name="test_regression[REG-041]" time="5.874" /><testcase classname="tests.test_regression" name="test_regression[REG-006]" time="4.129" /><testcase classname="tests.test_regression" name="test_regression[REG-031]" time="3.648" /><testcase classname="tests.test_regression" name="test_regression[REG-017]" time="4.063" /><testcase classname="tests.test_regression" name="test_regression[REG-007]" time="4.070" /><testcase classname="tests.test_regression" name="test_regression[REG-032]" time="4.242" /><testcase classname="tests.test_regression" name="test_regression[REG-042]" time="4.254" /><testcase classname="tests.test_regression" name="test_regression[REG-018]" time="4.304" /><testcase classname="tests.test_regression" name="test_regression[REG-008]" time="4.111" /><testcase classname="tests.test_regression" name="test_regression[REG-033]" time="4.361" /><testcase classname="tests.test_regression" name="test_regression[REG-043]" time="4.226" /><testcase classname="tests.test_regression" name="test_regression[REG-019]" time="4.319" /><testcase classname="tests.test_regression" name="test_regression[REG-009]" time="4.214" /><testcase classname="tests.test_regression" name="test_regression[REG-034]" time="3.495" /><testcase classname="tests.test_regression" name="test_regression[REG-020]" time="3.688"><failure message="AssertionError: assert 'High risk' in '🟡 Moderate risk — standard precautions and PPE required'">case = {'test_id': 'REG-020', 'category': 'Regression', 'module': 'Risk Heatmap', 'test_name': 'Risk Heatmap Formaldehyde Overall Risk appears in High risk band', ...}
+authenticated_driver = &lt;selenium.webdriver.chrome.webdriver.WebDriver (session="ced2102d046acd6b4848f010a62430a0")&gt;
+live_base_url = 'http://localhost:5173/'
+
+    @pytest.mark.parametrize("case", CASES, ids=[c["test_id"] for c in CASES])
+    def test_regression(case, authenticated_driver, live_base_url):
+        drv = authenticated_driver
+        kind = case["params"]["kind"]
+    
+        if kind == "reg_total_96":
+            ov = OverviewPage(drv, live_base_url)
+            assert ov.get_metric_values()["TOTAL INGREDIENTS"] == "96"
+        elif kind == "reg_danger_count":
+            ov = OverviewPage(drv, live_base_url)
+            ov.select_hazard_filter("DANGER")
+            assert int(ov.get_metric_values()["TOTAL INGREDIENTS"]) == ov.row_count() &gt; 10
+        elif kind == "reg_avg_mw":
+            assert "g/mol" in OverviewPage(drv, live_base_url).get_metric_values()["AVG MOL. WEIGHT"]
+        elif kind == "reg_avg_ph":
+            val = float(OverviewPage(drv, live_base_url).get_metric_values()["AVG pH"])
+            assert 6.0 &lt; val &lt; 8.0
+        elif kind == "reg_danger_ratio":
+            assert "%" in OverviewPage(drv, live_base_url).get_metric_values()["DANGER RATIO"]
+        elif kind == "reg_ing_ethanol":
+            ip = IngredientsPage(drv, live_base_url)
+            ip.open()
+            ip.select_ingredient("Ethanol")
+            assert "SAFE" in ip.get_detail_hazard() and "C2H5OH" in drv.find_element(By.CSS_SELECTOR, ".formula-block").text
+        elif kind == "reg_ing_azide":
+            ip = IngredientsPage(drv, live_base_url)
+            ip.open()
+            ip.select_ingredient("Sodium Azide")
+            assert "DANGER" in ip.get_detail_hazard() and ip.get_metric_values()["CAS Number"] == "26628-22-8"
+        elif kind == "reg_ing_hcl":
+            ip = IngredientsPage(drv, live_base_url)
+            ip.open()
+            ip.select_ingredient("Hydrochloric Acid")
+            assert ip.get_metric_values()["pH"] == "1" and any("PPE" in n for n in ip.get_safety_notes())
+        elif kind == "reg_form_low":
+            fp = FormulationPage(drv, live_base_url)
+            fp.open()
+            fp.add_ingredient("Ethanol", 10, "ml")
+            fp.add_ingredient("Glycerol", 10, "ml")
+            assert any("LOW" in a for a in fp.get_alerts())
+        elif kind == "reg_form_med":
+            fp = FormulationPage(drv, live_base_url)
+            fp.open()
+            fp.add_ingredient("Sodium Azide", 1, "g")
+            assert any("MEDIUM" in a for a in fp.get_alerts())
+        elif kind == "reg_form_high":
+            fp = FormulationPage(drv, live_base_url)
+            fp.open()
+            for nm in ["Sodium Azide", "Formaldehyde", "Chloroform"]:
+                fp.add_ingredient(nm, 1, "ml")
+            assert any("HIGH" in a for a in fp.get_alerts())
+        elif kind == "reg_form_avg":
+            fp = FormulationPage(drv, live_base_url)
+            fp.open()
+            fp.add_ingredient("Ethanol", 1, "ml")
+            fp.add_ingredient("Glycerol", 1, "ml")
+            assert fp.get_metric_values()["Avg pH"] == "7.00"
+        elif kind == "reg_analysis_all":
+            ap = AnalysisPage(drv, live_base_url)
+            ap.open()
+            assert ap.get_metric_values()["Total"] == "96"
+        elif kind == "reg_analysis_danger":
+            ap = AnalysisPage(drv, live_base_url)
+            ap.open()
+            assert int(ap.get_metric_values()["Danger entries"]) &gt; 10
+        elif kind == "reg_analysis_pick":
+            ap = AnalysisPage(drv, live_base_url)
+            ap.open()
+            ap.pick_specific_ingredient("Ethanol")
+            ap.pick_specific_ingredient("Sodium Azide")
+            m = ap.get_metric_values()
+            assert m["Total"] == "2" and m["Danger entries"] == "1"
+        elif kind in {"reg_prof_ethanol", "reg_prof_azide", "reg_prof_bme"}:
+            pp = ProfilerPage(drv, live_base_url)
+            pp.open()
+            target = {"reg_prof_ethanol": "Ethanol", "reg_prof_azide": "Sodium Azide", "reg_prof_bme": "beta-Mercaptoethanol"}[kind]
+            pp.search(target)
+            assert target in pp.get_card_names()
+        elif kind in {"reg_hm_hcl", "reg_hm_formaldehyde", "reg_hm_ethanol"}:
+            hp = RiskHeatmapPage(drv, live_base_url)
+            hp.open()
+            hp.switch_to_lookup()
+            target = {"reg_hm_hcl": "Hydrochloric Acid", "reg_hm_formaldehyde": "Formaldehyde", "reg_hm_ethanol": "Ethanol"}[kind]
+            hp.lookup_ingredient(target)
+            txt = drv.find_element(By.CSS_SELECTOR, ".risk-interp").text
+            if kind == "reg_hm_hcl":
+                assert "75" in drv.find_element(By.CSS_SELECTOR, ".risk-card").text
+            elif kind == "reg_hm_formaldehyde":
+&gt;               assert "High risk" in txt
+E               AssertionError: assert 'High risk' in '🟡 Moderate risk — standard precautions and PPE required'
+
+tests\test_regression.py:110: AssertionError</failure></testcase><testcase classname="tests.test_regression" name="test_regression[REG-044]" time="4.240" /><testcase classname="tests.test_regression" name="test_regression[REG-035]" time="3.563" /><testcase classname="tests.test_regression" name="test_regression[REG-010]" time="4.109" /><testcase classname="tests.test_regression" name="test_regression[REG-045]" time="4.129" /><testcase classname="tests.test_regression" name="test_regression[REG-021]" time="4.189" /><testcase classname="tests.test_regression" name="test_regression[REG-036]" time="4.304" /><testcase classname="tests.test_regression" name="test_regression[REG-011]" time="4.818" /><testcase classname="tests.test_regression" name="test_regression[REG-022]" time="3.938" /><testcase classname="tests.test_regression" name="test_regression[REG-046]" time="4.247" /><testcase classname="tests.test_regression" name="test_regression[REG-037]" time="4.138" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-001]" time="3.530" /><testcase classname="tests.test_regression" name="test_regression[REG-023]" time="4.402" /><testcase classname="tests.test_regression" name="test_regression[REG-047]" time="4.264" /><testcase classname="tests.test_regression" name="test_regression[REG-038]" time="4.273" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-002]" time="4.069" /><testcase classname="tests.test_regression" name="test_regression[REG-048]" time="3.966" /><testcase classname="tests.test_regression" name="test_regression[REG-024]" time="4.059" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-003]" time="4.074" /><testcase classname="tests.test_regression" name="test_regression[REG-039]" time="4.150" /><testcase classname="tests.test_regression" name="test_regression[REG-025]" time="3.945" /><testcase classname="tests.test_regression" name="test_regression[REG-049]" time="4.133" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-004]" time="4.064" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-011]" time="4.766" /><testcase classname="tests.test_regression" name="test_regression[REG-026]" time="4.332" /><testcase classname="tests.test_regression" name="test_regression[REG-050]" time="4.099" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-005]" time="3.989" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-012]" time="4.200" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-007]" time="4.124" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-020]" time="4.574" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-006]" time="3.924" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-008]" time="3.739" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-001]" time="3.537" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-013]" time="4.734" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-007]" time="4.010" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-009]" time="4.102" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-002]" time="4.202" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-014]" time="4.794" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-008]" time="3.949" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-010]" time="6.376" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-003]" time="4.215" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-015]" time="4.337" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-009]" time="4.026" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-004]" time="3.658" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-016]" time="4.842" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-011]" time="4.025" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-010]" time="3.598" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-005]" time="3.993" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-014]" time="4.150" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-012]" time="4.631" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-017]" time="4.571" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-006]" time="4.517" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-015]" time="3.927" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-013]" time="3.495" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-018]" time="5.033" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-020]" time="3.102"><skipped type="pytest.skip" message="NOT_APPLICABLE::No active-devices session management UI exists.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::No active-devices session management UI exists.</skipped></testcase><testcase classname="tests.test_session_management" name="test_session_management[SESS-016]" time="3.863" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-005]" time="3.861" /><testcase classname="tests.test_responsive_design" name="test_responsive_design[RESP-019]" time="5.157" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-001]" time="3.938" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-017]" time="3.303" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-006]" time="3.888" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-002]" time="3.930" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-018]" time="4.566" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-009]" time="4.037" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-007]" time="3.871" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-003]" time="3.969" /><testcase classname="tests.test_session_management" name="test_session_management[SESS-019]" time="3.090"><skipped type="pytest.skip" message="NOT_APPLICABLE::Server sessions Map currently has no configurable idle TTL expiration.">C:\Users\vishy\OneDrive\Desktop\Python Work\app\automation\conftest.py:34: NOT_APPLICABLE::Server sessions Map currently has no configurable idle TTL expiration.</skipped></testcase><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-010]" time="3.994" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-008]" time="4.299" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-004]" time="3.773" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-013]" time="4.039" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-011]" time="3.961" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-016]" time="4.052" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-019]" time="4.006" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-014]" time="3.836" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-012]" time="3.945" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-017]" time="4.121" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-020]" time="3.747" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-015]" time="3.839" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-022]" time="4.228" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-018]" time="3.716" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-021]" time="3.697" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-024]" time="3.902" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-023]" time="4.117" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-026]" time="3.738" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-028]" time="4.021"><failure message="assert 20 == 5&#10; +  where 20 = len([&lt;selenium.webdriver.remote.webelement.WebElement (session=&quot;d1b0d8d943df4963836e561bdc85abc2&quot;, element=&quot;f.36CA828A1C05...43df4963836e561bdc85abc2&quot;, element=&quot;f.36CA828A1C05ED0CBF6B99631A85BE9B.d.974B07CB1ADF42436F2ED5964D803D4B.e.26&quot;)&gt;, ...])&#10; +    where [&lt;selenium.webdriver.remote.webelement.WebElement (session=&quot;d1b0d8d943df4963836e561bdc85abc2&quot;, element=&quot;f.36CA828A1C05...43df4963836e561bdc85abc2&quot;, element=&quot;f.36CA828A1C05ED0CBF6B99631A85BE9B.d.974B07CB1ADF42436F2ED5964D803D4B.e.26&quot;)&gt;, ...] = find_elements('css selector', '.risk-bar-row')&#10; +      where find_elements = &lt;selenium.webdriver.chrome.webdriver.WebDriver (session=&quot;d1b0d8d943df4963836e561bdc85abc2&quot;)&gt;.find_elements&#10; +      and   'css selector' = By.CSS_SELECTOR">case = {'test_id': 'UI-028', 'category': 'UI Validation', 'module': 'Risk Heatmap', 'test_name': 'Risk Heatmap Lookup tab renders 5 horizontal progress bars per match', ...}
+authenticated_driver = &lt;selenium.webdriver.chrome.webdriver.WebDriver (session="d1b0d8d943df4963836e561bdc85abc2")&gt;
+live_base_url = 'http://localhost:5173/'
+
+    @pytest.mark.parametrize("case", CASES, ids=[c["test_id"] for c in CASES])
+    def test_ui_validation(case, authenticated_driver, live_base_url):
+        drv = authenticated_driver
+        p = case["params"]
+        kind = p["kind"]
+    
+        if kind == "doc_title":
+            assert "Labmetrica" in drv.title
+        elif kind == "overview_basics":
+            ov = OverviewPage(drv, live_base_url)
+            assert ov.get_page_heading() == "Labmetrica"
+        elif kind == "overview_filters":
+            btns = drv.find_elements(By.CSS_SELECTOR, ".filter-pill-group .filter-pill")
+            assert [b.text.strip() for b in btns] == ["ALL", "DANGER", "WARNING", "SAFE", "INFO", "UNKNOWN"]
+        elif kind == "overview_metrics":
+            ov = OverviewPage(drv, live_base_url)
+            assert len(ov.get_metric_values()) == 4
+        elif kind == "overview_charts":
+            ov = OverviewPage(drv, live_base_url)
+            assert ov.chart_count() == 3
+        elif kind == "overview_table_96":
+            ov = OverviewPage(drv, live_base_url)
+            assert ov.row_count() == 96
+        elif kind.startswith("overview_filter_"):
+            ov = OverviewPage(drv, live_base_url)
+            target = kind.replace("overview_filter_", "").upper()
+            ov.select_hazard_filter(target)
+            assert ov.row_count() == 96 if target == "ALL" else ov.row_count() &gt; 0
+        elif kind in {"ing_basics", "ing_hero", "ing_metrics", "ing_notes"}:
+            ip = IngredientsPage(drv, live_base_url)
+            ip.open()
+            if kind == "ing_basics":
+                assert ip.get_page_heading() == "Ingredient Detail"
+            elif kind == "ing_hero":
+                assert ip.get_detail_name() and ip.get_detail_hazard()
+            elif kind == "ing_metrics":
+                assert len(ip.get_metric_values()) == 5
+            else:
+                assert len(ip.get_safety_notes()) &gt;= 3
+        elif kind in {"form_ui", "form_empty", "form_populated"}:
+            fp = FormulationPage(drv, live_base_url)
+            fp.open()
+            if kind == "form_ui":
+                assert fp.get_page_heading() == "Formulation Builder"
+            elif kind == "form_empty":
+                assert any("No ingredients added" in a for a in fp.get_alerts())
+            else:
+                fp.add_ingredient("Ethanol", 10, "ml")
+                assert len(fp.get_metric_values()) == 4
+        elif kind in {"analysis_ui", "analysis_summary"}:
+            ap = AnalysisPage(drv, live_base_url)
+            ap.open()
+            if kind == "analysis_ui":
+                assert len(drv.find_elements(By.CSS_SELECTOR, ".multiselect")) == 2
+            else:
+                assert len(ap.get_metric_values()) == 3
+        elif kind in {"datasets_ui", "datasets_dropzone"}:
+            dp = DatasetsPage(drv, live_base_url)
+            dp.open()
+            if kind == "datasets_ui":
+                assert "name, formula" in drv.find_element(By.CSS_SELECTOR, ".formula-block").text
+            else:
+                assert len(drv.find_elements(By.CSS_SELECTOR, ".file-drop")) == 1
+        elif kind in {"profiler_empty", "profiler_card", "profiler_no_match"}:
+            pp = ProfilerPage(drv, live_base_url)
+            pp.open()
+            if kind == "profiler_empty":
+                assert len(drv.find_elements(*pp.EMPTY_HERO)) == 1
+            elif kind == "profiler_card":
+                pp.search("Ethanol")
+                assert pp.card_count() &gt;= 1
+            else:
+                pp.search("NO_SUCH_COMPOUND_XYZ")
+                assert any("No ingredient found" in a for a in pp.get_alerts())
+        elif kind in {"heatmap_tabs", "heatmap_table", "heatmap_topn", "heatmap_lookup_bars"}:
+            hp = RiskHeatmapPage(drv, live_base_url)
+            hp.open()
+            if kind == "heatmap_tabs":
+                assert len(drv.find_elements(By.CSS_SELECTOR, ".tab-btn")) == 2
+            elif kind == "heatmap_table":
+                assert len(drv.find_elements(By.CSS_SELECTOR, ".heatmap-colorbar")) == 1
+            elif kind == "heatmap_topn":
+                assert hp.heatmap_row_count() == 30
+            else:
+                hp.switch_to_lookup()
+                hp.lookup_ingredient("Ethanol")
+&gt;               assert len(drv.find_elements(By.CSS_SELECTOR, ".risk-bar-row")) == 5
+E               assert 20 == 5
+E                +  where 20 = len([&lt;selenium.webdriver.remote.webelement.WebElement (session="d1b0d8d943df4963836e561bdc85abc2", element="f.36CA828A1C05...43df4963836e561bdc85abc2", element="f.36CA828A1C05ED0CBF6B99631A85BE9B.d.974B07CB1ADF42436F2ED5964D803D4B.e.26")&gt;, ...])
+E                +    where [&lt;selenium.webdriver.remote.webelement.WebElement (session="d1b0d8d943df4963836e561bdc85abc2", element="f.36CA828A1C05...43df4963836e561bdc85abc2", element="f.36CA828A1C05ED0CBF6B99631A85BE9B.d.974B07CB1ADF42436F2ED5964D803D4B.e.26")&gt;, ...] = find_elements('css selector', '.risk-bar-row')
+E                +      where find_elements = &lt;selenium.webdriver.chrome.webdriver.WebDriver (session="d1b0d8d943df4963836e561bdc85abc2")&gt;.find_elements
+E                +      and   'css selector' = By.CSS_SELECTOR
+
+tests\test_ui_validation.py:108: AssertionError</failure></testcase><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-025]" time="3.839" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-029]" time="3.837" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-027]" time="3.765" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-030]" time="4.188" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-031]" time="4.121" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-032]" time="4.212" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-033]" time="3.775" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-034]" time="4.776" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-035]" time="4.878" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-036]" time="4.384" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-037]" time="4.432" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-038]" time="3.752" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-039]" time="3.856" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-040]" time="4.482" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-041]" time="3.894" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-042]" time="3.889" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-043]" time="3.810" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-044]" time="3.834" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-045]" time="3.849" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-046]" time="3.813" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-047]" time="3.870" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-048]" time="3.848" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-049]" time="3.908" /><testcase classname="tests.test_ui_validation" name="test_ui_validation[UI-050]" time="3.699" /></testsuite></testsuites>

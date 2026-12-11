@@ -1,0 +1,147 @@
+Test ID: AUTH-031
+Test Name: Login form prevents SQL-injection string in email input
+Timestamp: 2026-12-11T10:20:32.225212+00:00
+Page URL: http://localhost:5173/
+Exception: TimeoutException
+Screenshots: ['C:\\Users\\vishy\\OneDrive\\Desktop\\Python Work\\app\\automation\\screenshots\\AUTH-031_phase8-full-suite_Login_form_prevents_SQL-injection_string_in_email_input_20261211T102031Z.png', 'C:\\Users\\vishy\\OneDrive\\Desktop\\Python Work\\app\\automation\\Test Results\\Screenshots\\AUTH-031_phase8-full-suite_Login_form_prevents_SQL-injection_string_in_email_input_20261211T102031Z.png']
+
+--- Browser Console Logs ---
+[DEBUG] (console-api) http://localhost:5173/@vite/client 788:8 "[vite] connecting..."
+[DEBUG] (console-api) http://localhost:5173/@vite/client 911:14 "[vite] connected."
+[INFO] (console-api) http://localhost:5173/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=85e11d54 21606:24 "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools" "font-weight:bold"
+
+--- Python Stack Trace ---
+case = {'test_id': 'AUTH-031', 'category': 'Authentication', 'module': 'Authentication', 'test_name': 'Login form prevents SQL-injection string in email input', ...}
+driver = <selenium.webdriver.chrome.webdriver.WebDriver (session="9ea08cf6f563c9745fabf9f44787d032")>
+live_base_url = 'http://localhost:5173/'
+
+    @pytest.mark.parametrize("case", CASES, ids=[c["test_id"] for c in CASES])
+    def test_authentication(case, driver, live_base_url):
+        p = case["params"]
+        kind = p["kind"]
+    
+        if case.get("default_status") == "NOT_APPLICABLE":
+            mark_not_applicable(case["unsupported_reason"])
+        if case.get("default_status") == "BLOCKED":
+            mark_blocked(case["unsupported_reason"])
+        if p.get("requires_backend") and not is_backend_configured():
+            mark_blocked("API_BASE_URL is not configured; backend authentication endpoint cannot be verified.")
+        if p.get("requires_oauth") and not (Settings.GOOGLE_TEST_USER and is_backend_configured()):
+            mark_blocked("Google OAuth test configuration / API_BASE_URL not configured.")
+    
+        login = LoginPage(driver, live_base_url)
+    
+        if kind == "login_render":
+            login.open_root()
+            assert login.is_loaded()
+            assert "Labmetrica" in driver.page_source
+        elif kind == "login_submit_btn":
+            login.open_root()
+            assert driver.find_element(*login.SUBMIT_BTN).is_enabled()
+        elif kind == "login_chips":
+            login.open_root()
+            chips = driver.find_elements(By.CSS_SELECTOR, ".chip-btn")
+            assert len(chips) >= 2
+        elif kind == "login_empty_email":
+            login.open_root()
+            driver.find_element(*login.SUBMIT_BTN).click()
+            assert login.is_loaded()
+        elif kind == "login_malformed_email":
+            login.open_root()
+            login.login_with_email(p["email"])
+            assert login.is_loaded()
+        elif kind == "login_valid":
+            login.open_root()
+            login.login_with_email(p["email"])
+            wait_visible(driver, (By.CSS_SELECTOR, ".sidebar-nav"))
+        elif kind == "login_chip_click":
+            login.open_root()
+            login.click_quick_login_chip(p["email"])
+            wait_visible(driver, (By.CSS_SELECTOR, ".sidebar-nav"))
+        elif kind == "login_denied":
+            login.open_root()
+            login.login_with_email(p["email"])
+>           err = login.get_error_message()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_authentication.py:60: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+pages\login_page.py:29: in get_error_message
+    return wait_visible(self.driver, self.ERROR_BANNER).text.strip()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+utils\wait_utils.py:7: in wait_visible
+    return WebDriverWait(driver, timeout or Settings.EXPLICIT_WAIT_SEC).until(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <selenium.webdriver.support.wait.WebDriverWait (session="9ea08cf6f563c9745fabf9f44787d032")>
+method = <function visibility_of_element_located.<locals>._predicate at 0x0000022486645C70>
+message = ''
+
+    def until(self, method: Callable[[D], Literal[False] | T], message: str = "") -> T:
+        """Wait until the method returns a value that is not False.
+    
+        Calls the method provided with the driver as an argument until the
+        return value does not evaluate to ``False``.
+    
+        Args:
+            method: A callable object that takes a WebDriver instance as an
+                argument.
+            message: Optional message for TimeoutException.
+    
+        Returns:
+            The result of the last call to `method`.
+    
+        Raises:
+            TimeoutException: If 'method' does not return a truthy value within
+                the WebDriverWait object's timeout.
+    
+        Example:
+            >>> from selenium.webdriver.common.by import By
+            >>> from selenium.webdriver.support.wait import WebDriverWait
+            >>> from selenium.webdriver.support import expected_conditions as EC
+            >>>
+            >>> # Wait until an element is visible on the page
+            >>> wait = WebDriverWait(driver, 10)
+            >>> element = wait.until(EC.visibility_of_element_located((By.ID, "exampleId")))
+            >>> print(element.text)
+        """
+        screen = None
+        stacktrace = None
+    
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            if time.monotonic() > end_time:
+                break
+            time.sleep(self._poll)
+>       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message: 
+E       Stacktrace:
+E       Symbols not available. Dumping unresolved backtrace:
+E       	(No symbol) [0x7ff640592c85]
+E       	(No symbol) [0x7ff640494b20]
+E       	(No symbol) [0x7ff640304313]
+E       	(No symbol) [0x7ff640b0fb11]
+E       	(No symbol) [0x7ff640b0fd6c]
+E       	(No symbol) [0x7ff640b3e117]
+E       	(No symbol) [0x7ff640338551]
+E       	(No symbol) [0x7ff64031d3f1]
+E       	(No symbol) [0x7ff64031e723]
+E       	(No symbol) [0x7ff6409f6cdf]
+E       	(No symbol) [0x7ff640a183b8]
+E       	(No symbol) [0x7ff640a0ca88]
+E       	(No symbol) [0x7ff6406baede]
+E       	(No symbol) [0x7ff6404a4003]
+E       	(No symbol) [0x7ff64049ebd4]
+E       	(No symbol) [0x7ff64049ed64]
+E       	(No symbol) [0x7ff64048796c]
+E       	(No symbol) [0x7ffc904bdda7]
+E       	(No symbol) [0x7ffc91ff9c6c]
+
+C:\Users\vishy\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\support\wait.py:121: TimeoutException

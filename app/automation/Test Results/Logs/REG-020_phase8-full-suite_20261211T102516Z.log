@@ -1,0 +1,109 @@
+Test ID: REG-020
+Test Name: Risk Heatmap Formaldehyde Overall Risk appears in High risk band
+Timestamp: 2026-12-11T10:25:16.243182+00:00
+Page URL: http://localhost:5173/#/risk-heatmap
+Exception: AssertionError
+Screenshots: ['C:\\Users\\vishy\\OneDrive\\Desktop\\Python Work\\app\\automation\\screenshots\\REG-020_phase8-full-suite_Risk_Heatmap_Formaldehyde_Overall_Risk_appears_in_High_risk__20261211T102516Z.png', 'C:\\Users\\vishy\\OneDrive\\Desktop\\Python Work\\app\\automation\\Test Results\\Screenshots\\REG-020_phase8-full-suite_Risk_Heatmap_Formaldehyde_Overall_Risk_appears_in_High_risk__20261211T102516Z.png']
+
+--- Browser Console Logs ---
+[DEBUG] (console-api) http://localhost:5173/@vite/client 788:8 "[vite] connecting..."
+[DEBUG] (console-api) http://localhost:5173/@vite/client 911:14 "[vite] connected."
+[INFO] (console-api) http://localhost:5173/node_modules/.vite/deps/chunk-HCIN4FJ4.js?v=85e11d54 21606:24 "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools" "font-weight:bold"
+
+--- Python Stack Trace ---
+case = {'test_id': 'REG-020', 'category': 'Regression', 'module': 'Risk Heatmap', 'test_name': 'Risk Heatmap Formaldehyde Overall Risk appears in High risk band', ...}
+authenticated_driver = <selenium.webdriver.chrome.webdriver.WebDriver (session="ced2102d046acd6b4848f010a62430a0")>
+live_base_url = 'http://localhost:5173/'
+
+    @pytest.mark.parametrize("case", CASES, ids=[c["test_id"] for c in CASES])
+    def test_regression(case, authenticated_driver, live_base_url):
+        drv = authenticated_driver
+        kind = case["params"]["kind"]
+    
+        if kind == "reg_total_96":
+            ov = OverviewPage(drv, live_base_url)
+            assert ov.get_metric_values()["TOTAL INGREDIENTS"] == "96"
+        elif kind == "reg_danger_count":
+            ov = OverviewPage(drv, live_base_url)
+            ov.select_hazard_filter("DANGER")
+            assert int(ov.get_metric_values()["TOTAL INGREDIENTS"]) == ov.row_count() > 10
+        elif kind == "reg_avg_mw":
+            assert "g/mol" in OverviewPage(drv, live_base_url).get_metric_values()["AVG MOL. WEIGHT"]
+        elif kind == "reg_avg_ph":
+            val = float(OverviewPage(drv, live_base_url).get_metric_values()["AVG pH"])
+            assert 6.0 < val < 8.0
+        elif kind == "reg_danger_ratio":
+            assert "%" in OverviewPage(drv, live_base_url).get_metric_values()["DANGER RATIO"]
+        elif kind == "reg_ing_ethanol":
+            ip = IngredientsPage(drv, live_base_url)
+            ip.open()
+            ip.select_ingredient("Ethanol")
+            assert "SAFE" in ip.get_detail_hazard() and "C2H5OH" in drv.find_element(By.CSS_SELECTOR, ".formula-block").text
+        elif kind == "reg_ing_azide":
+            ip = IngredientsPage(drv, live_base_url)
+            ip.open()
+            ip.select_ingredient("Sodium Azide")
+            assert "DANGER" in ip.get_detail_hazard() and ip.get_metric_values()["CAS Number"] == "26628-22-8"
+        elif kind == "reg_ing_hcl":
+            ip = IngredientsPage(drv, live_base_url)
+            ip.open()
+            ip.select_ingredient("Hydrochloric Acid")
+            assert ip.get_metric_values()["pH"] == "1" and any("PPE" in n for n in ip.get_safety_notes())
+        elif kind == "reg_form_low":
+            fp = FormulationPage(drv, live_base_url)
+            fp.open()
+            fp.add_ingredient("Ethanol", 10, "ml")
+            fp.add_ingredient("Glycerol", 10, "ml")
+            assert any("LOW" in a for a in fp.get_alerts())
+        elif kind == "reg_form_med":
+            fp = FormulationPage(drv, live_base_url)
+            fp.open()
+            fp.add_ingredient("Sodium Azide", 1, "g")
+            assert any("MEDIUM" in a for a in fp.get_alerts())
+        elif kind == "reg_form_high":
+            fp = FormulationPage(drv, live_base_url)
+            fp.open()
+            for nm in ["Sodium Azide", "Formaldehyde", "Chloroform"]:
+                fp.add_ingredient(nm, 1, "ml")
+            assert any("HIGH" in a for a in fp.get_alerts())
+        elif kind == "reg_form_avg":
+            fp = FormulationPage(drv, live_base_url)
+            fp.open()
+            fp.add_ingredient("Ethanol", 1, "ml")
+            fp.add_ingredient("Glycerol", 1, "ml")
+            assert fp.get_metric_values()["Avg pH"] == "7.00"
+        elif kind == "reg_analysis_all":
+            ap = AnalysisPage(drv, live_base_url)
+            ap.open()
+            assert ap.get_metric_values()["Total"] == "96"
+        elif kind == "reg_analysis_danger":
+            ap = AnalysisPage(drv, live_base_url)
+            ap.open()
+            assert int(ap.get_metric_values()["Danger entries"]) > 10
+        elif kind == "reg_analysis_pick":
+            ap = AnalysisPage(drv, live_base_url)
+            ap.open()
+            ap.pick_specific_ingredient("Ethanol")
+            ap.pick_specific_ingredient("Sodium Azide")
+            m = ap.get_metric_values()
+            assert m["Total"] == "2" and m["Danger entries"] == "1"
+        elif kind in {"reg_prof_ethanol", "reg_prof_azide", "reg_prof_bme"}:
+            pp = ProfilerPage(drv, live_base_url)
+            pp.open()
+            target = {"reg_prof_ethanol": "Ethanol", "reg_prof_azide": "Sodium Azide", "reg_prof_bme": "beta-Mercaptoethanol"}[kind]
+            pp.search(target)
+            assert target in pp.get_card_names()
+        elif kind in {"reg_hm_hcl", "reg_hm_formaldehyde", "reg_hm_ethanol"}:
+            hp = RiskHeatmapPage(drv, live_base_url)
+            hp.open()
+            hp.switch_to_lookup()
+            target = {"reg_hm_hcl": "Hydrochloric Acid", "reg_hm_formaldehyde": "Formaldehyde", "reg_hm_ethanol": "Ethanol"}[kind]
+            hp.lookup_ingredient(target)
+            txt = drv.find_element(By.CSS_SELECTOR, ".risk-interp").text
+            if kind == "reg_hm_hcl":
+                assert "75" in drv.find_element(By.CSS_SELECTOR, ".risk-card").text
+            elif kind == "reg_hm_formaldehyde":
+>               assert "High risk" in txt
+E               AssertionError: assert 'High risk' in '🟡 Moderate risk — standard precautions and PPE required'
+
+tests\test_regression.py:110: AssertionError

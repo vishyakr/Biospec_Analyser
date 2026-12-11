@@ -1,3 +1,60 @@
-   .streamlit/secrets.toml
-   .venv/
-   __pycache__/
+﻿# Dependencies and build outputs
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local runtime application data
+app/labmetrica-react/server/data/stock.json
+
+# Redundant root-file copies inside app/ (root files are canonical)
+/app/app.py
+/app/requirements.txt
+/app/ingredients.csv
+/app/ingredients.json
+/app/convert.py
+/app/locustfile.py
+/app/report.html
+/app/results_*.csv
+
+# Automation scratch, drivers, and duplicate config
+app/automation/.venv/
+app/automation/drivers/
+app/automation/screenshots/
+app/automation/logs/
+app/automation/reports/
+app/automation/config/pytest.ini
+app/automation/Test Results/JSON/workers/
+app/automation/Test Results/JSON/workers_archive_*/
+app/automation/Test Results/Logs/*local-*
+app/automation/Test Results/Logs/*phase8-stage*
+app/automation/Test Results/Screenshots/*local-*
+app/automation/Test Results/Screenshots/*phase8-stage*
+
+# Generated performance reports at repo root
+/report.html
+/results_*.csv
+
+# Load-testing temporary logs, raw HTML, and intermediate CSVs
+app/load-testing/__pycache__/
+app/load-testing/*.log
+app/load-testing/*_report.html
+app/load-testing/results_exceptions.csv
+app/load-testing/results_failures.csv
+app/load-testing/results_stats_history.csv
+
+# Stress-testing temporary logs, large raw HTML, and per-stage raw history CSVs
+app/stress-testing/__pycache__/
+app/stress-testing/*.log
+app/stress-testing/*_report.html
+app/stress-testing/stage_*_stats_history.csv
+app/stress-testing/stage_*_exceptions.csv
+app/stress-testing/stage_*_failures.csv

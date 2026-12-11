@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Labmetrica — Redirecting</title>
+    <script>
+      (function () {
+        var pathParts = window.location.pathname.split('/').filter(Boolean);
+        var base = pathParts.length > 0 ? '/' + pathParts[0] + '/' : '/';
+        var routeHash = window.location.hash || '#/overview';
+        window.location.replace(window.location.origin + base + routeHash);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to Labmetrica…</p>
+  </body>
+</html>

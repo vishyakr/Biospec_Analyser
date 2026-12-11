@@ -1,0 +1,16 @@
+{
+  "low_risk_formulation": [
+    { "name": "Ethanol", "amount": 50.0, "unit": "ml" },
+    { "name": "Glycerol", "amount": 10.0, "unit": "ml" },
+    { "name": "Tris Buffer", "amount": 1.2, "unit": "g" }
+  ],
+  "medium_risk_formulation": [
+    { "name": "Sodium Azide", "amount": 0.5, "unit": "g" },
+    { "name": "Ethanol", "amount": 25.0, "unit": "ml" }
+  ],
+  "high_risk_formulation": [
+    { "name": "Sodium Azide", "amount": 0.5, "unit": "g" },
+    { "name": "Formaldehyde", "amount": 10.0, "unit": "ml" },
+    { "name": "Chloroform", "amount": 15.0, "unit": "ml" }
+  ]
+}

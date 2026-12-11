@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-11T09:51:44.801383+00:00",
+  "base_url": "http://localhost:5173/",
+  "api_base_url": "http://localhost:3001",
+  "attempts": 1,
+  "http_status": 200,
+  "response_time_ms": 10.25,
+  "html_valid": true,
+  "js_assets": [
+    {
+      "url": "http://localhost:5173/@vite/client",
+      "status": 200,
+      "bytes": 182535
+    },
+    {
+      "url": "http://localhost:5173/src/main.jsx",
+      "status": 200,
+      "bytes": 2189
+    }
+  ],
+  "css_assets": [],
+  "asset_failures": [],
+  "react_rendered": true,
+  "backend_reachable": true,
+  "backend_status_code": 200,
+  "errors": [],
+  "status": "PASSED"
+}

@@ -1,0 +1,962 @@
+[
+  {
+    "name": "Bovine Serum Albumin",
+    "formula": "(protein)",
+    "mw": 66500.0,
+    "ph": 7.4,
+    "qty": "10g",
+    "purity": 98.0,
+    "cas": "9048-46-8",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Sodium Azide",
+    "formula": "NaN3",
+    "mw": 65.01,
+    "ph": 7.0,
+    "qty": "5g",
+    "purity": 99.5,
+    "cas": "26628-22-8",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Polysorbate 80",
+    "formula": "C64H124O26",
+    "mw": 1310.0,
+    "ph": 6.5,
+    "qty": "50ml",
+    "purity": 99.0,
+    "cas": "9005-65-6",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Formaldehyde",
+    "formula": "CH2O",
+    "mw": 30.03,
+    "ph": 4.0,
+    "qty": "100ml",
+    "purity": 37.0,
+    "cas": "50-00-0",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Ethanol",
+    "formula": "C2H5OH",
+    "mw": 46.07,
+    "ph": 7.0,
+    "qty": "200ml",
+    "purity": 99.8,
+    "cas": "64-17-5",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Triton X-100",
+    "formula": "C14H22O",
+    "mw": 647.0,
+    "ph": 7.0,
+    "qty": "25ml",
+    "purity": 98.0,
+    "cas": "9002-93-1",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Glycerol",
+    "formula": "C3H8O3",
+    "mw": 92.09,
+    "ph": 7.0,
+    "qty": "100ml",
+    "purity": 99.5,
+    "cas": "56-81-5",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Ethidium Bromide",
+    "formula": "C21H20BrN3",
+    "mw": 394.3,
+    "ph": 7.0,
+    "qty": "1g",
+    "purity": 95.0,
+    "cas": "1239-45-8",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "EDTA",
+    "formula": "C10H16N2O8",
+    "mw": 292.24,
+    "ph": 8.0,
+    "qty": "50g",
+    "purity": 99.0,
+    "cas": "60-00-4",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Tris Buffer",
+    "formula": "C4H11NO3",
+    "mw": 121.14,
+    "ph": 8.5,
+    "qty": "100g",
+    "purity": 99.9,
+    "cas": "77-86-1",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "PEG-400",
+    "formula": "C2nH4n+2On+1",
+    "mw": 400.0,
+    "ph": 6.0,
+    "qty": "250ml",
+    "purity": 99.0,
+    "cas": "25322-68-3",
+    "hazard": "INFO"
+  },
+  {
+    "name": "Mannitol",
+    "formula": "C6H14O6",
+    "mw": 182.17,
+    "ph": 7.0,
+    "qty": "50g",
+    "purity": 99.5,
+    "cas": "69-65-8",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Histidine",
+    "formula": "C6H9N3O2",
+    "mw": 155.15,
+    "ph": 7.6,
+    "qty": "10g",
+    "purity": 98.5,
+    "cas": "71-00-1",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Polysorbate 20",
+    "formula": "C58H114O26",
+    "mw": 1228.0,
+    "ph": 6.5,
+    "qty": "50ml",
+    "purity": 99.0,
+    "cas": "9005-64-5",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Mercury Chloride",
+    "formula": "HgCl2",
+    "mw": 271.52,
+    "ph": 4.5,
+    "qty": "5g",
+    "purity": 99.9,
+    "cas": "7487-94-7",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Acetic Acid",
+    "formula": "CH3COOH",
+    "mw": 60.05,
+    "ph": 3.5,
+    "qty": "100ml",
+    "purity": 99.8,
+    "cas": "64-19-7",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Acetone",
+    "formula": "C3H6O",
+    "mw": 58.08,
+    "ph": 7.0,
+    "qty": "500ml",
+    "purity": 99.5,
+    "cas": "67-64-1",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Acetonitrile",
+    "formula": "C2H3N",
+    "mw": 41.05,
+    "ph": 7.0,
+    "qty": "250ml",
+    "purity": 99.9,
+    "cas": "75-05-8",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Acrylamide",
+    "formula": "C3H5NO",
+    "mw": 71.08,
+    "ph": 7.0,
+    "qty": "100g",
+    "purity": 98.0,
+    "cas": "79-06-1",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Agar",
+    "formula": "C12H18O9",
+    "mw": 336.3,
+    "ph": 7.0,
+    "qty": "100g",
+    "purity": 99.0,
+    "cas": "9002-18-0",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Agarose",
+    "formula": "C12H18O9",
+    "mw": 120000.0,
+    "ph": 7.0,
+    "qty": "50g",
+    "purity": 99.5,
+    "cas": "9012-36-6",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Ammonium Acetate",
+    "formula": "C2H7NO2",
+    "mw": 77.08,
+    "ph": 7.0,
+    "qty": "100g",
+    "purity": 98.0,
+    "cas": "631-61-8",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Ammonium Bicarbonate",
+    "formula": "NH4HCO3",
+    "mw": 79.06,
+    "ph": 7.8,
+    "qty": "100g",
+    "purity": 99.0,
+    "cas": "1066-33-7",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Ammonium Chloride",
+    "formula": "NH4Cl",
+    "mw": 53.49,
+    "ph": 5.5,
+    "qty": "250g",
+    "purity": 99.5,
+    "cas": "12125-02-9",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Ammonium Persulfate",
+    "formula": "H8N2O8S2",
+    "mw": 228.2,
+    "ph": 5.0,
+    "qty": "25g",
+    "purity": 98.0,
+    "cas": "7727-54-0",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Ammonium Sulfate",
+    "formula": "(NH4)2SO4",
+    "mw": 132.14,
+    "ph": 5.5,
+    "qty": "500g",
+    "purity": 99.0,
+    "cas": "7783-20-2",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Ampicillin",
+    "formula": "C16H19N3O4S",
+    "mw": 349.4,
+    "ph": 8.5,
+    "qty": "5g",
+    "purity": 96.0,
+    "cas": "69-53-4",
+    "hazard": "INFO"
+  },
+  {
+    "name": "Ascorbic Acid",
+    "formula": "C6H8O6",
+    "mw": 176.12,
+    "ph": 3.0,
+    "qty": "100g",
+    "purity": 99.5,
+    "cas": "50-81-7",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Boric Acid",
+    "formula": "H3BO3",
+    "mw": 61.83,
+    "ph": 5.1,
+    "qty": "500g",
+    "purity": 99.5,
+    "cas": "10043-35-3",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Bromophenol Blue",
+    "formula": "C19H10Br4O5S",
+    "mw": 669.96,
+    "ph": 7.0,
+    "qty": "1g",
+    "purity": 95.0,
+    "cas": "115-39-9",
+    "hazard": "INFO"
+  },
+  {
+    "name": "Calcium Chloride",
+    "formula": "CaCl2",
+    "mw": 110.98,
+    "ph": 7.0,
+    "qty": "500g",
+    "purity": 99.0,
+    "cas": "10043-52-4",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Calcium Phosphate",
+    "formula": "Ca3(PO4)2",
+    "mw": 310.18,
+    "ph": 7.0,
+    "qty": "100g",
+    "purity": 98.0,
+    "cas": "7758-87-4",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Chloroform",
+    "formula": "CHCl3",
+    "mw": 119.38,
+    "ph": 7.0,
+    "qty": "500ml",
+    "purity": 99.0,
+    "cas": "67-66-3",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Citric Acid",
+    "formula": "C6H8O7",
+    "mw": 192.12,
+    "ph": 2.2,
+    "qty": "500g",
+    "purity": 99.5,
+    "cas": "77-92-9",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Copper Sulfate",
+    "formula": "CuSO4",
+    "mw": 159.61,
+    "ph": 4.0,
+    "qty": "100g",
+    "purity": 99.0,
+    "cas": "7758-98-7",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "DMSO",
+    "formula": "C2H6OS",
+    "mw": 78.13,
+    "ph": 7.0,
+    "qty": "100ml",
+    "purity": 99.9,
+    "cas": "67-68-5",
+    "hazard": "INFO"
+  },
+  {
+    "name": "Dextrose",
+    "formula": "C6H12O6",
+    "mw": 180.16,
+    "ph": 7.0,
+    "qty": "500g",
+    "purity": 99.5,
+    "cas": "50-99-7",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Dimethylformamide",
+    "formula": "C3H7NO",
+    "mw": 73.09,
+    "ph": 7.0,
+    "qty": "250ml",
+    "purity": 99.8,
+    "cas": "68-12-2",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Dithiothreitol",
+    "formula": "C4H10O2S2",
+    "mw": 154.25,
+    "ph": 7.0,
+    "qty": "1g",
+    "purity": 99.0,
+    "cas": "3483-12-3",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Dopamine HCl",
+    "formula": "C8H12ClNO2",
+    "mw": 189.64,
+    "ph": 5.0,
+    "qty": "5g",
+    "purity": 98.0,
+    "cas": "62-31-7",
+    "hazard": "INFO"
+  },
+  {
+    "name": "Ethylene Glycol",
+    "formula": "C2H6O2",
+    "mw": 62.07,
+    "ph": 7.0,
+    "qty": "500ml",
+    "purity": 99.0,
+    "cas": "107-21-1",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Ferric Chloride",
+    "formula": "FeCl3",
+    "mw": 162.2,
+    "ph": 3.0,
+    "qty": "100g",
+    "purity": 98.0,
+    "cas": "7705-08-0",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Folic Acid",
+    "formula": "C19H19N7O6",
+    "mw": 441.4,
+    "ph": 7.0,
+    "qty": "25g",
+    "purity": 97.0,
+    "cas": "59-30-3",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Glucose",
+    "formula": "C6H12O6",
+    "mw": 180.16,
+    "ph": 7.0,
+    "qty": "500g",
+    "purity": 99.9,
+    "cas": "492-62-6",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Glutaraldehyde",
+    "formula": "C5H8O2",
+    "mw": 100.12,
+    "ph": 7.0,
+    "qty": "100ml",
+    "purity": 25.0,
+    "cas": "111-30-8",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Guanidine HCl",
+    "formula": "CH6ClN3",
+    "mw": 95.53,
+    "ph": 7.0,
+    "qty": "100g",
+    "purity": 99.0,
+    "cas": "50-01-1",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "HEPES",
+    "formula": "C8H18N2O4S",
+    "mw": 238.3,
+    "ph": 7.4,
+    "qty": "100g",
+    "purity": 99.5,
+    "cas": "7365-45-9",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Hydrochloric Acid",
+    "formula": "HCl",
+    "mw": 36.46,
+    "ph": 1.0,
+    "qty": "500ml",
+    "purity": 37.0,
+    "cas": "7647-01-0",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Hydrogen Peroxide",
+    "formula": "H2O2",
+    "mw": 34.01,
+    "ph": 4.5,
+    "qty": "500ml",
+    "purity": 30.0,
+    "cas": "7722-84-1",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Imidazole",
+    "formula": "C3H4N2",
+    "mw": 68.08,
+    "ph": 6.95,
+    "qty": "100g",
+    "purity": 99.0,
+    "cas": "288-32-4",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Isopropanol",
+    "formula": "C3H8O",
+    "mw": 60.1,
+    "ph": 7.0,
+    "qty": "500ml",
+    "purity": 99.9,
+    "cas": "67-63-0",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Kanamycin",
+    "formula": "C18H36N4O11",
+    "mw": 484.5,
+    "ph": 8.0,
+    "qty": "1g",
+    "purity": 95.0,
+    "cas": "8063-07-8",
+    "hazard": "INFO"
+  },
+  {
+    "name": "L-Arginine",
+    "formula": "C6H14N4O2",
+    "mw": 174.2,
+    "ph": 10.76,
+    "qty": "25g",
+    "purity": 98.5,
+    "cas": "74-79-3",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "L-Cysteine",
+    "formula": "C3H7NO2S",
+    "mw": 121.16,
+    "ph": 5.07,
+    "qty": "10g",
+    "purity": 98.0,
+    "cas": "52-90-4",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "L-Glutamine",
+    "formula": "C5H10N2O3",
+    "mw": 146.15,
+    "ph": 7.0,
+    "qty": "100g",
+    "purity": 99.0,
+    "cas": "56-85-9",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "L-Proline",
+    "formula": "C5H9NO2",
+    "mw": 115.13,
+    "ph": 6.3,
+    "qty": "25g",
+    "purity": 99.0,
+    "cas": "147-85-3",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Lactic Acid",
+    "formula": "C3H6O3",
+    "mw": 90.08,
+    "ph": 2.44,
+    "qty": "100ml",
+    "purity": 85.0,
+    "cas": "50-21-5",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Lithium Chloride",
+    "formula": "LiCl",
+    "mw": 42.39,
+    "ph": 7.0,
+    "qty": "100g",
+    "purity": 99.0,
+    "cas": "7447-41-8",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Magnesium Chloride",
+    "formula": "MgCl2",
+    "mw": 95.21,
+    "ph": 7.0,
+    "qty": "500g",
+    "purity": 98.0,
+    "cas": "7786-30-3",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Magnesium Sulfate",
+    "formula": "MgSO4",
+    "mw": 120.37,
+    "ph": 7.0,
+    "qty": "500g",
+    "purity": 99.5,
+    "cas": "7487-88-9",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Maleic Acid",
+    "formula": "C4H4O4",
+    "mw": 116.07,
+    "ph": 1.9,
+    "qty": "100g",
+    "purity": 99.0,
+    "cas": "110-16-7",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Methanol",
+    "formula": "CH3OH",
+    "mw": 32.04,
+    "ph": 7.0,
+    "qty": "500ml",
+    "purity": 99.9,
+    "cas": "67-56-1",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Methylene Blue",
+    "formula": "C16H18ClN3S",
+    "mw": 319.85,
+    "ph": 7.0,
+    "qty": "25g",
+    "purity": 95.0,
+    "cas": "61-73-4",
+    "hazard": "INFO"
+  },
+  {
+    "name": "Nonidet P-40",
+    "formula": "C34H62O10",
+    "mw": 582.8,
+    "ph": 7.0,
+    "qty": "100ml",
+    "purity": 98.0,
+    "cas": "9016-45-9",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "PBS Buffer",
+    "formula": "NaCl+KCl+Na2HPO4",
+    "mw": 350.0,
+    "ph": 7.4,
+    "qty": "500ml",
+    "purity": 99.0,
+    "cas": "N/A",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Phenol",
+    "formula": "C6H5OH",
+    "mw": 94.11,
+    "ph": 6.0,
+    "qty": "500ml",
+    "purity": 99.0,
+    "cas": "108-95-2",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Phenol Red",
+    "formula": "C19H14O5S",
+    "mw": 354.38,
+    "ph": 7.0,
+    "qty": "5g",
+    "purity": 95.0,
+    "cas": "143-74-8",
+    "hazard": "INFO"
+  },
+  {
+    "name": "Phosphoric Acid",
+    "formula": "H3PO4",
+    "mw": 97.99,
+    "ph": 1.5,
+    "qty": "500ml",
+    "purity": 85.0,
+    "cas": "7664-38-2",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Potassium Chloride",
+    "formula": "KCl",
+    "mw": 74.55,
+    "ph": 7.0,
+    "qty": "500g",
+    "purity": 99.5,
+    "cas": "7447-40-7",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Potassium Hydroxide",
+    "formula": "KOH",
+    "mw": 56.11,
+    "ph": 13.5,
+    "qty": "250g",
+    "purity": 85.0,
+    "cas": "1310-58-3",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Potassium Iodide",
+    "formula": "KI",
+    "mw": 166.0,
+    "ph": 7.0,
+    "qty": "100g",
+    "purity": 99.5,
+    "cas": "7681-11-0",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Propidium Iodide",
+    "formula": "C27H34I2N4",
+    "mw": 668.4,
+    "ph": 7.0,
+    "qty": "100mg",
+    "purity": 95.0,
+    "cas": "25535-16-4",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Proteinase K",
+    "formula": "(protein)",
+    "mw": 28900.0,
+    "ph": 7.5,
+    "qty": "100mg",
+    "purity": 90.0,
+    "cas": "39450-01-6",
+    "hazard": "INFO"
+  },
+  {
+    "name": "Pyridine",
+    "formula": "C5H5N",
+    "mw": 79.1,
+    "ph": 8.5,
+    "qty": "250ml",
+    "purity": 99.8,
+    "cas": "110-86-1",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Saponin",
+    "formula": "C30H48O3",
+    "mw": 456.7,
+    "ph": 7.0,
+    "qty": "25g",
+    "purity": 90.0,
+    "cas": "8047-15-2",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Silver Nitrate",
+    "formula": "AgNO3",
+    "mw": 169.87,
+    "ph": 5.4,
+    "qty": "25g",
+    "purity": 99.8,
+    "cas": "7761-88-8",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Sodium Bicarbonate",
+    "formula": "NaHCO3",
+    "mw": 84.01,
+    "ph": 8.3,
+    "qty": "500g",
+    "purity": 99.5,
+    "cas": "144-55-8",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Sodium Carbonate",
+    "formula": "Na2CO3",
+    "mw": 105.99,
+    "ph": 11.5,
+    "qty": "500g",
+    "purity": 99.5,
+    "cas": "497-19-8",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Sodium Chloride",
+    "formula": "NaCl",
+    "mw": 58.44,
+    "ph": 7.0,
+    "qty": "1000g",
+    "purity": 99.9,
+    "cas": "7647-14-5",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Sodium Dodecyl Sulfate",
+    "formula": "C12H25NaO4S",
+    "mw": 288.38,
+    "ph": 7.0,
+    "qty": "100g",
+    "purity": 99.0,
+    "cas": "151-21-3",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Sodium Hydroxide",
+    "formula": "NaOH",
+    "mw": 40.0,
+    "ph": 13.0,
+    "qty": "500g",
+    "purity": 97.0,
+    "cas": "1310-73-2",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Sodium Hypochlorite",
+    "formula": "NaClO",
+    "mw": 74.44,
+    "ph": 11.0,
+    "qty": "500ml",
+    "purity": 5.0,
+    "cas": "7681-52-9",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Sodium Phosphate",
+    "formula": "Na3PO4",
+    "mw": 163.94,
+    "ph": 11.5,
+    "qty": "500g",
+    "purity": 96.0,
+    "cas": "7601-54-9",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Streptomycin",
+    "formula": "C21H39N7O12",
+    "mw": 581.58,
+    "ph": 7.0,
+    "qty": "5g",
+    "purity": 95.0,
+    "cas": "57-92-1",
+    "hazard": "INFO"
+  },
+  {
+    "name": "Sucrose",
+    "formula": "C12H22O11",
+    "mw": 342.3,
+    "ph": 7.0,
+    "qty": "1000g",
+    "purity": 99.9,
+    "cas": "57-50-1",
+    "hazard": "SAFE"
+  },
+  {
+    "name": "Sulfuric Acid",
+    "formula": "H2SO4",
+    "mw": 98.08,
+    "ph": 1.0,
+    "qty": "500ml",
+    "purity": 95.0,
+    "cas": "7664-93-9",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "TEMED",
+    "formula": "C6H16N2",
+    "mw": 116.21,
+    "ph": 7.0,
+    "qty": "25ml",
+    "purity": 99.0,
+    "cas": "110-18-9",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Tetracycline",
+    "formula": "C22H24N2O8",
+    "mw": 444.43,
+    "ph": 7.0,
+    "qty": "5g",
+    "purity": 95.0,
+    "cas": "60-54-8",
+    "hazard": "INFO"
+  },
+  {
+    "name": "Toluene",
+    "formula": "C7H8",
+    "mw": 92.14,
+    "ph": 7.0,
+    "qty": "500ml",
+    "purity": 99.5,
+    "cas": "108-88-3",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Trichloroacetic Acid",
+    "formula": "C2HCl3O2",
+    "mw": 163.39,
+    "ph": 1.2,
+    "qty": "100g",
+    "purity": 99.0,
+    "cas": "76-03-9",
+    "hazard": "DANGER"
+  },
+  {
+    "name": "Triethanolamine",
+    "formula": "C6H15NO3",
+    "mw": 149.19,
+    "ph": 10.5,
+    "qty": "250ml",
+    "purity": 99.0,
+    "cas": "102-71-6",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Urea",
+    "formula": "CH4N2O",
+    "mw": 60.06,
+    "ph": 7.0,
+    "qty": "500g",
+    "purity": 99.0,
+    "cas": "57-13-6",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Xylene Cyanol",
+    "formula": "C25H27N2NaO6S",
+    "mw": 538.54,
+    "ph": 7.0,
+    "qty": "5g",
+    "purity": 95.0,
+    "cas": "2650-17-1",
+    "hazard": "INFO"
+  },
+  {
+    "name": "Zinc Chloride",
+    "formula": "ZnCl2",
+    "mw": 136.28,
+    "ph": 4.0,
+    "qty": "100g",
+    "purity": 98.0,
+    "cas": "7646-85-7",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "Zinc Sulfate",
+    "formula": "ZnSO4",
+    "mw": 161.47,
+    "ph": 4.5,
+    "qty": "100g",
+    "purity": 99.0,
+    "cas": "7733-02-0",
+    "hazard": "WARNING"
+  },
+  {
+    "name": "beta-Mercaptoethanol",
+    "formula": "C2H6OS",
+    "mw": 78.13,
+    "ph": 7.0,
+    "qty": "100ml",
+    "purity": 99.0,
+    "cas": "60-24-2",
+    "hazard": "DANGER"
+  }
+]

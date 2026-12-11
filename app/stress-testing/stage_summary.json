@@ -1,0 +1,82 @@
+{
+  "host_url": "http://127.0.0.1:64491",
+  "cpu_cores": 16,
+  "pre_hashes": {
+    "ingredients.csv": "60127d93de0a3bad015b66398cea437536071c9d1ca32022cc67feaeea87f1e4",
+    "ingredients.json": "b287dae28b7b3b784a472c12b44d7eb5d0ccefb1f65c509a089a1bb695539018",
+    "stock.json": "d5942cd84be0b3fedf0c59f904950b5d1e00d11426a04a6784895bac37e39ecd"
+  },
+  "post_hashes": {
+    "ingredients.csv": "60127d93de0a3bad015b66398cea437536071c9d1ca32022cc67feaeea87f1e4",
+    "ingredients.json": "b287dae28b7b3b784a472c12b44d7eb5d0ccefb1f65c509a089a1bb695539018",
+    "stock.json": "d5942cd84be0b3fedf0c59f904950b5d1e00d11426a04a6784895bac37e39ecd"
+  },
+  "integrity_ok": true,
+  "stages": [
+    {
+      "users": 100,
+      "spawn_rate": 10,
+      "run_secs": 130,
+      "ramp_secs": 10.0,
+      "hold_secs": 120,
+      "locust_exit_code": 0,
+      "total_reqs": 6576,
+      "failed_reqs": 0,
+      "failure_pct": 0.0,
+      "healthy_after": true,
+      "status": "completed"
+    },
+    {
+      "users": 200,
+      "spawn_rate": 20,
+      "run_secs": 130,
+      "ramp_secs": 10.0,
+      "hold_secs": 120,
+      "locust_exit_code": 0,
+      "total_reqs": 13133,
+      "failed_reqs": 0,
+      "failure_pct": 0.0,
+      "healthy_after": true,
+      "status": "completed"
+    },
+    {
+      "users": 300,
+      "spawn_rate": 25,
+      "run_secs": 132,
+      "ramp_secs": 12.0,
+      "hold_secs": 120,
+      "locust_exit_code": 0,
+      "total_reqs": 19864,
+      "failed_reqs": 0,
+      "failure_pct": 0.0,
+      "healthy_after": true,
+      "status": "completed"
+    },
+    {
+      "users": 500,
+      "spawn_rate": 25,
+      "run_secs": 140,
+      "ramp_secs": 20.0,
+      "hold_secs": 120,
+      "locust_exit_code": 0,
+      "total_reqs": 34034,
+      "failed_reqs": 0,
+      "failure_pct": 0.0,
+      "healthy_after": true,
+      "status": "completed"
+    },
+    {
+      "users": 1000,
+      "spawn_rate": 50,
+      "run_secs": 140,
+      "ramp_secs": 20.0,
+      "hold_secs": 120,
+      "locust_exit_code": 0,
+      "total_reqs": 68065,
+      "failed_reqs": 0,
+      "failure_pct": 0.0,
+      "healthy_after": true,
+      "status": "completed"
+    }
+  ]
+}
