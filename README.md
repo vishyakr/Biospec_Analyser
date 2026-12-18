@@ -217,6 +217,51 @@ python utils/summary_generator.py --results "Test Results/JSON/execution-results
 
 ---
 
+## Backend API Testing
+
+**Status:** `PASS`
+
+- **Test ID:** API-001
+- **Test Name:** Backend Health Check Validation
+- **Objective:** Verify that the LabMetrica Express backend is operational and returns the expected health information.
+- **Endpoint:** `GET /api/health`
+- **Testing Framework:** Pytest + Requests
+
+### Test Results
+
+| Validation | Expected Result | Actual Result |
+|---|---|---|
+| HTTP Status | 200 | 200 |
+| JSON Response | Valid JSON | Valid JSON |
+| Health Status | ok | ok |
+| Node Identifier | BIO-01 | BIO-01 |
+| Overall Result | PASS | PASS |
+
+**Test Summary:**
+- Total new test cases: 1
+- Passed: 1
+- Failed: 0
+- Pass rate: 100%
+
+### Execution Instructions
+
+1. Start the Express backend (`node server/index.js` from `app/labmetrica-react`).
+2. Navigate to the automation testing directory (`cd app/automation`).
+3. Run:
+   ```bash
+   python -m pytest tests/test_api_health.py -v -s
+   ```
+4. The backend must be accessible on port `3001` (`http://localhost:3001`), unless `API_BASE_URL` is configured differently.
+
+### Additional Information
+
+- `API-001` is part of the existing pytest automation framework (`app/automation/tests/test_api_health.py`).
+- It validates backend availability and the expected JSON health response.
+- The test does not modify application functionality.
+- GitHub Actions static-only execution may mark this test as blocked when no backend URL (`API_BASE_URL`) is configured.
+
+---
+
 ## 8. Baseline Load Testing (`app/load-testing/`)
 
 Simulates **100 concurrent virtual users** (`10 users/s` ramp, `60s` hold) against an isolated local Node.js Express server serving the built React SPA (`dist/`):
